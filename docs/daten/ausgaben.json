@@ -1,0 +1,1720 @@
+{
+ "format": 1,
+ "ausgaben": [
+  {
+   "id": "2026-12-24",
+   "datum": "2026-12-24",
+   "titel": "Denkfehler beim Geld: Wie dein Gehirn dich austrickst",
+   "bereich": "Gehirn & Lernen",
+   "vorspann": [
+    {
+     "typ": "absatz",
+     "text": "Ein Glücksrad, ein Kaffeebecher und 66.465 Depots zeigen: Wir entscheiden bei Geld oft nicht so vernünftig, wie wir glauben. Wer die typischen Denkfehler kennt, kauft, verhandelt und investiert später klüger."
+    }
+   ],
+   "marktecke": {
+    "titel": "Weihnachtsrally: Der DAX nähert sich dem Rekord",
+    "bloecke": [
+     {
+      "typ": "absatz",
+      "text": "Der DAX schloss am 23. Dezember bei 26.305,62 Punkten, ein Plus von 1,41 Prozent und der fünfte Gewinntag in Folge. Seit dem Tief am 16. Dezember stieg er um rund 6 Prozent, getragen von zyklischen Werten wie Banken, Bau und Autos. Bis zum Rekordhoch von Mitte November fehlen knapp 700 Punkte. Eine Weihnachtsrally ist ein häufiges Muster, aber kein Naturgesetz."
+     }
+    ],
+    "stand": "Stand: 23.12.2026 · Quellen: dpa-AFX (über ARIVA.DE), wallstreet-online"
+   },
+   "abschnitte": [
+    {
+     "titel": "Zwei Forscher gegen den vernünftigen Menschen",
+     "bloecke": [
+      {
+       "typ": "absatz",
+       "text": "Lange gingen Ökonomen von einem Idealbild aus: dem Homo oeconomicus. Er rechnet kühl, kennt alle Preise und wählt immer das Beste für sich. Zwei israelische Psychologen hielten das für ein Märchen. Daniel Kahneman und Amos Tversky begannen 1969 an der Hebräischen Universität Jerusalem, systematisch zu testen, wie Menschen wirklich urteilen."
+      },
+      {
+       "typ": "absatz",
+       "text": "Ihr Ergebnis: Unser Gehirn nutzt Heuristiken, also gedankliche Abkürzungen. Die sind meist nützlich, weil sie schnell sind. Aber sie führen in bestimmten Situationen immer wieder in dieselbe Richtung daneben. Genau das macht sie so interessant: Die Fehler sind nicht zufällig, sondern vorhersagbar."
+      },
+      {
+       "typ": "absatz",
+       "text": "Kahneman beschrieb später zwei Denkweisen. System 1 arbeitet schnell, automatisch und mühelos, etwa wenn du ein wütendes Gesicht erkennst oder 2 plus 2 rechnest. System 2 arbeitet langsam und anstrengend, etwa wenn du 17 mal 24 im Kopf rechnest. Die meisten Denkfehler entstehen, wenn System 1 antwortet, obwohl eigentlich System 2 gefragt wäre, und wir es nicht einmal merken."
+      },
+      {
+       "typ": "absatz",
+       "text": "1979 veröffentlichten die beiden die Prospect Theory in der Fachzeitschrift Econometrica. Sie wurde zu einer Grundlage der Verhaltensökonomie. Kahneman erhielt dafür 2002 den Wirtschaftsnobelpreis; Tversky war 1996 gestorben, und Nobelpreise werden nicht nach dem Tod vergeben. 2011 fasste Kahneman alles im Bestseller „Schnelles Denken, langsames Denken“ zusammen. Er starb im März 2024 mit 90 Jahren."
+      },
+      {
+       "typ": "skizze",
+       "text": "Vom Seminar in Jerusalem bis zum Bestseller: die wichtigsten Stationen."
+      }
+     ]
+    },
+    {
+     "titel": "Verlustaversion: Verluste tun mehr weh",
+     "bloecke": [
+      {
+       "typ": "absatz",
+       "text": "Stell dir eine Wette vor: Münzwurf, bei Kopf gewinnst du 100 Euro, bei Zahl verlierst du 100 Euro. Rechnerisch ein faires Spiel. Trotzdem lehnen die meisten ab. Der Grund heißt Verlustaversion: Ein Verlust fühlt sich stärker an als ein gleich großer Gewinn."
+      },
+      {
+       "typ": "absatz",
+       "text": "Als grobe Faustregel gilt, dass ein Verlust etwa doppelt so schwer wiegt. Das ist eine Schätzung aus Experimenten; je nach Studie, Betrag und Personengruppe fällt der Wert unterschiedlich aus, und manche Forscher halten ihn für überschätzt. Die Richtung des Effekts ist aber vielfach bestätigt."
+      },
+      {
+       "typ": "absatz",
+       "text": "Ein berühmter Ableger ist der Besitztumseffekt. In einem Versuch von 1990 bekam die Hälfte der Studierenden einen Kaffeebecher geschenkt. Die Besitzer wollten ihn im Schnitt erst für etwa 7 Dollar hergeben, die anderen boten nur etwa 3 Dollar. Derselbe Becher war plötzlich mehr als doppelt so viel wert, nur weil er einem gehörte. Deshalb fällt es auch schwer, alte Sachen zu verkaufen oder ein Abo zu kündigen."
+      },
+      {
+       "typ": "skizze",
+       "text": "Die Gefühlskurve: Verluste ziehen stärker nach unten als Gewinne nach oben."
+      }
+     ]
+    },
+    {
+     "titel": "Der Ankereffekt: Ein Glücksrad verändert Schätzungen",
+     "bloecke": [
+      {
+       "typ": "absatz",
+       "text": "In einem Experiment von Tversky und Kahneman, veröffentlicht 1974, drehten Versuchspersonen ein Glücksrad. Es war heimlich so präpariert, dass es nur bei 10 oder bei 65 stehen blieb. Danach sollten sie schätzen, wie viel Prozent der Länder in den Vereinten Nationen afrikanisch sind."
+      },
+      {
+       "typ": "absatz",
+       "text": "Wer die 10 gesehen hatte, schätzte im Mittel 25 Prozent. Wer die 65 gesehen hatte, schätzte 45 Prozent. Eine völlig zufällige Zahl verschob das Urteil um 20 Prozentpunkte. Das ist der Ankereffekt: Die erste Zahl, die wir hören, wird zum Ausgangspunkt, und wir passen uns nur zögerlich davon weg an."
+      },
+      {
+       "typ": "absatz",
+       "text": "Im Alltag begegnen dir Anker ständig: der durchgestrichene Preis neben dem Angebot, die erste Forderung in einer Gehaltsverhandlung, der Listenpreis beim Autohändler. Für dich heißt das: Wer zuerst eine Zahl nennt, setzt oft den Rahmen. Und bevor du ein Angebot bewertest, lohnt sich ein eigener Vergleichswert, den du vorher recherchiert hast."
+      },
+      {
+       "typ": "skizze",
+       "text": "Gleiche Frage, anderer Anker: Das Glücksrad verschob die Schätzung um 20 Punkte."
+      }
+     ]
+    },
+    {
+     "titel": "An der Börse: Gewinner verkaufen, Verlierer behalten",
+     "bloecke": [
+      {
+       "typ": "absatz",
+       "text": "Besonders teuer werden Denkfehler beim Investieren. Der Finanzforscher Terrance Odean wertete 1998 die Handelsdaten von 10.000 Konten eines US-Discount-Brokers aus. Die Anleger verkauften Aktien mit Gewinn deutlich bereitwilliger als Aktien mit Verlust. Das nennt man Dispositionseffekt. Wer verkauft, macht einen Verlust endgültig, und das tut weh. Also hofft man lieber weiter. Laut Studie lohnte sich dieses Verhalten nicht."
+      },
+      {
+       "typ": "absatz",
+       "text": "Ein zweiter Fehler ist Selbstüberschätzung. Brad Barber und Terrance Odean untersuchten 66.465 Haushalte von 1991 bis 1996. Der Durchschnittshaushalt tauschte pro Jahr etwa 75 Prozent seines Depots aus. Das Fünftel, das am meisten handelte, erzielte nur 11,4 Prozent Rendite im Jahr, der Markt dagegen 17,9 Prozent. Die Gebühren und schlechten Zeitpunkte fraßen den Vorteil auf."
+      },
+      {
+       "typ": "absatz",
+       "text": "Der Titel der Studie fasst es zusammen: Handeln ist gefährlich für dein Vermögen. Das bedeutet nicht, dass Aktien schlecht sind, sondern dass ständiges Hin und Her selten hilft. Die Zahlen gelten für US-Anleger der 1990er-Jahre; die Grundmuster wurden aber in vielen Ländern wiedergefunden."
+      },
+      {
+       "typ": "skizze",
+       "text": "Jahresrendite 1991 bis 1996: Die aktivsten Händler lagen weit hinter dem Markt."
+      }
+     ]
+    },
+    {
+     "titel": "Gegenmittel: Das langsame Denken einschalten",
+     "bloecke": [
+      {
+       "typ": "absatz",
+       "text": "Denkfehler verschwinden nicht, nur weil man sie kennt. Auch Kahneman sagte, er falle selbst darauf herein. Was hilft, sind feste Abläufe, die das schnelle Bauchgefühl bremsen und das langsame, prüfende Denken einschalten."
+      },
+      {
+       "typ": "absatz",
+       "text": "Erstens: Regeln vorher aufschreiben, nicht im Moment der Aufregung. Zweitens: einen eigenen Anker setzen, also Preise oder Werte recherchieren, bevor du ein Angebot siehst. Drittens: bei allem, was du schon besitzt, fragen: Würde ich das heute zu diesem Preis neu kaufen? Viertens: bei großen Entscheidungen eine Nacht darüber schlafen. Fünftens: Entscheidungen automatisieren, wo es geht, damit die Stimmung des Tages weniger Einfluss hat."
+      },
+      {
+       "typ": "absatz",
+       "text": "Das gilt auch in der Technik: Bei einer Störung an einer Maschine ist die erste Vermutung oft ein Anker. Wer stur bei ihr bleibt, übersieht die eigentliche Ursache. Eine Checkliste ist nichts anderes als ein Werkzeug gegen Denkfehler."
+      },
+      {
+       "typ": "skizze",
+       "text": "Fünf Bremsen fürs Bauchgefühl, bevor du über Geld entscheidest."
+      },
+      {
+       "typ": "merksatz",
+       "text": "Am Glücksrad hängt ein Kaffeebecher mit Anker: Er kostet doppelt so viel, weil er mir gehört, und wer ihn ständig umtauscht, verliert Geld."
+      }
+     ]
+    }
+   ],
+   "woerter": [],
+   "fragen": [
+    {
+     "id": "2026-12-24-1",
+     "frage": "Welche Zahlen zeigte das präparierte Glücksrad, und wie verschoben sich die Schätzungen?",
+     "antwort": "10 oder 65; Schätzungen im Mittel 25 bzw. 45 Prozent."
+    },
+    {
+     "id": "2026-12-24-2",
+     "frage": "Was besagt die Verlustaversion, und welche Faustregel gibt es?",
+     "antwort": "Verluste wiegen stärker als gleich große Gewinne, grob etwa doppelt so schwer (Schätzung)."
+    },
+    {
+     "id": "2026-12-24-3",
+     "frage": "Was ist der Besitztumseffekt am Beispiel des Kaffeebechers?",
+     "antwort": "Besitzer wollten ca. 7 Dollar, Käufer boten ca. 3 Dollar für denselben Becher."
+    },
+    {
+     "id": "2026-12-24-4",
+     "frage": "Was ist der Dispositionseffekt?",
+     "antwort": "Gewinner-Aktien werden zu früh verkauft, Verlierer zu lange gehalten."
+    },
+    {
+     "id": "2026-12-24-5",
+     "frage": "Welche Rendite erzielten die aktivsten Händler bei Barber und Odean im Vergleich zum Markt?",
+     "antwort": "11,4 Prozent pro Jahr gegenüber 17,9 Prozent."
+    },
+    {
+     "id": "2026-12-24-6",
+     "frage": "Wo schloss der DAX am 23.12.2026, und wie viel fehlte zum Rekord?",
+     "antwort": "26.305,62 Punkte (+1,41 %); knapp 700 Punkte bis zum Rekordhoch."
+    }
+   ],
+   "quellen": [
+    {
+     "text": "Spektrum.de: Psychologe und Nobelpreisträger Daniel Kahneman ist gestorben",
+     "url": "https://www.spektrum.de/news/psychologe-und-nobelpreistraeger-daniel-kahneman-ist-gestorben/2212433"
+    },
+    {
+     "text": "Econlib: Daniel Kahneman (Biografie)",
+     "url": "https://www.econlib.org/library/Enc/bios/Kahneman.html"
+    },
+    {
+     "text": "Econometric Society: Prospect Theory – An Analysis of Decision under Risk (1979)",
+     "url": "https://www.econometricsociety.org/publications/econometrica/1979/03/01/prospect-theory-analysis-decision-under-risk"
+    },
+    {
+     "text": "Wikipedia: Prospect theory",
+     "url": "https://en.wikipedia.org/wiki/Prospect_theory"
+    },
+    {
+     "text": "Kahneman, Knetsch, Thaler (1990): Experimental Tests of the Endowment Effect",
+     "url": "https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Behavioral_Decision_Theory/Kahneman_et_al_1990_Experimental_tests.pdf"
+    },
+    {
+     "text": "Wikipedia: Endowment effect",
+     "url": "https://en.wikipedia.org/wiki/Endowment_effect"
+    },
+    {
+     "text": "Simply Psychology: Anchoring Bias (Tversky & Kahneman 1974)",
+     "url": "https://www.simplypsychology.org/what-is-the-anchoring-bias.html"
+    },
+    {
+     "text": "Odean (1998): Are Investors Reluctant to Realize Their Losses?",
+     "url": "https://faculty.haas.berkeley.edu/odean/papers/disposition/disposition.html"
+    },
+    {
+     "text": "Barber & Odean (2000): Trading Is Hazardous to Your Wealth (RePEc)",
+     "url": "https://ideas.repec.org/a/bla/jfinan/v55y2000i2p773-806.html"
+    },
+    {
+     "text": "ARIVA.DE / dpa-AFX: Weihnachtsrally treibt Dax Richtung Rekordhoch (23.12.2026)",
+     "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-weihnachtsrally-treibt-dax-12250792"
+    },
+    {
+     "text": "wallstreet-online: Aktien Frankfurt Schluss – DAX über 26.300 Punkten",
+     "url": "https://www.wallstreet-online.de/nachricht/21880524-aktien-frankfurt-schluss-dax-26-300-punkten-weihnachtsrally-laesst-rekorde-hoffen"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23",
+   "datum": "2026-12-23",
+   "titel": "Weihnachten: Woher Datum, Baum, Markt und Weihnachtsmann kommen",
+   "bereich": "Kultur & Kunst",
+   "vorspann": [
+    {
+     "typ": "absatz",
+     "text": "Morgen ist Heiligabend – aber kaum jemand weiß, dass fast alles daran jünger, zusammengesetzter und geschäftstüchtiger ist, als es aussieht. Heute zerlegst du das Fest in seine Bauteile wie eine alte Maschine: Wer hat welches Teil wann eingebaut?"
+    }
+   ],
+   "marktecke": {
+    "titel": "Weihnachtsrally: Vierter Gewinntag in Folge",
+    "bloecke": [
+     {
+      "typ": "absatz",
+      "text": "Der DAX stieg am 22.12. um 0,59 Prozent auf 25.939,93 Punkte, seit Jahresanfang liegt er fast 6 Prozent im Plus. Gebremst wurden Chipwerte: Infineon fiel um 2,3 Prozent, weil neue US-Gesetze den Export moderner KI-Chips nach China erschweren sollen. Eine Weihnachtsrally ist ein häufiges, aber kein garantiertes Muster."
+     }
+    ],
+    "stand": "Stand: 22.12.2026 · Quellen: dpa-AFX via ariva.de, finanzen.net"
+   },
+   "abschnitte": [
+    {
+     "titel": "Warum ausgerechnet der 25. Dezember?",
+     "bloecke": [
+      {
+       "typ": "absatz",
+       "text": "Die Bibel nennt kein Geburtsdatum für Jesus. Christliche Gelehrte versuchten schon im 2. Jahrhundert, es auszurechnen, konnten sich aber nicht einigen. Ein eigenes Geburtsfest gab es lange gar nicht."
+      },
+      {
+       "typ": "absatz",
+       "text": "Der älteste Beleg für den 25. Dezember steht im sogenannten Chronographen von 354, einem römischen Kalenderwerk. Dort heißt es zu diesem Tag: „Natus Christus in Betleem Iudeae“ – Christus wurde in Bethlehem in Judäa geboren. Die zugrunde liegende Liste entstand schon vor dem Jahr 336 in Rom. Nach dem Forschungskonsens wurde das Fest in den 330er-Jahren unter Kaiser Konstantin zuerst in Rom eingeführt."
+      },
+      {
+       "typ": "absatz",
+       "text": "Spannend: Im selben Kalender ist der 25. Dezember auch der Geburtstag des Sonnengottes Sol Invictus, des „unbesiegten Sonnengottes“, gefeiert zur Wintersonnenwende mit 30 statt der üblichen 24 Wagenrennen. Viele Forscher sehen darin den Hintergrund des Datums. Andere vermuten eine eigene christliche Berechnung. Das ist bis heute umstritten. Im Osten feierte man die Geburt übrigens am 6. Januar, dem Epiphaniasfest."
+      },
+      {
+       "typ": "absatz",
+       "text": "Für dich heißt das: Das Datum ist eine Festlegung, keine überlieferte Tatsache. Genau so arbeiten Historiker – sie trennen, was in Quellen steht, von dem, was man später daraus gefolgert hat."
+      },
+      {
+       "typ": "skizze",
+       "text": "Zwei Termine, ein Fest: Rom wählte den 25. Dezember, der Osten den 6. Januar."
+      }
+     ]
+    },
+    {
+     "titel": "Vom Bischof zum Christkind",
+     "bloecke": [
+      {
+       "typ": "absatz",
+       "text": "Der Nikolaus ist eigentlich zwei Männer. Nikolaus von Myra war im 4. Jahrhundert Bischof in der heutigen Südtürkei. Ein zweiter Bischof, Nikolaus von Sion, lebte im 6. Jahrhundert in derselben Gegend. Weil der Myrer bekannter war, wanderten die Wundergeschichten des anderen zu ihm – so entstand ein einziger „Superheiliger“, wie Forscher der Universität Hamburg sagen."
+      },
+      {
+       "typ": "absatz",
+       "text": "Die bekannteste Legende: Er versteckte heimlich Goldmünzen im Haus eines verarmten Vaters, damit dessen Töchter eine Mitgift hatten. Seit dem 12. Jahrhundert werden Kinder am 6. Dezember beschenkt."
+      },
+      {
+       "typ": "absatz",
+       "text": "Dann kam die Reformation. Martin Luther lehnte die Verehrung von Heiligen ab. Statt des Nikolaus brachte nun der „Heilige Christ“ die Gaben – in Luthers Familie ab 1531. Daraus wurde das Christkind, und die Bescherung wanderte auf Heiligabend. Ob Luther das Christkind wirklich „erfunden“ hat, ist allerdings nicht gesichert. Erst im 19. Jahrhundert übernahmen auch katholische Gegenden wie Bayern und das Rheinland den Brauch."
+      },
+      {
+       "typ": "skizze",
+       "text": "Wie die Bescherung vom 6. Dezember auf Heiligabend wanderte."
+      }
+     ]
+    },
+    {
+     "titel": "Der Tannenbaum: eine Erfindung vom Oberrhein",
+     "bloecke": [
+      {
+       "typ": "absatz",
+       "text": "Immergrüne Zweige galten schon in der Antike als Zeichen des Lebens. Als Wiege des Christbaums gilt aber das Elsass am Oberrhein, wo man im 16. Jahrhundert „Weihnachtsmeien“ in die Stube holte. Die Freiburger Bäckergeschichte von 1419 ist dagegen nicht belegt."
+      },
+      {
+       "typ": "absatz",
+       "text": "Was belegt ist: 1554 verbot Freiburg das Abhauen der Bäume – offenbar holten sich zu viele Leute einen. 1570 beschreibt eine Bremer Zunftchronik einen geschmückten Baum mit Äpfeln, Nüssen, Datteln, Brezeln und Papierblumen. Um 1660 tauchen am Hof in Hannover erstmals Kerzen am Baum auf. Mit den Kerzen wurde Weihnachten im 17. und 18. Jahrhundert immer mehr zu einem häuslichen Familienfest. Durchgesetzt hat sich der beleuchtete Baum aber erst Ende des 19. Jahrhunderts."
+      },
+      {
+       "typ": "absatz",
+       "text": "Heute ist daraus eine Branche geworden. 2024 wuchsen in Deutschland auf 19.100 Hektar außerhalb des Waldes Weihnachtsbäume, bewirtschaftet von 3.310 Betrieben. Größtes Anbaugebiet ist das Sauerland. Dazu kamen 1,8 Millionen importierte Bäume, 83 Prozent davon aus Dänemark. Eine Nordmanntanne kostet 2025 etwa 23 bis 30 Euro pro Meter."
+      },
+      {
+       "typ": "skizze",
+       "text": "Zeitstrahl: vom Verbot in Freiburg bis zum Massenprodukt."
+      }
+     ]
+    },
+    {
+     "titel": "Hat Coca-Cola den Weihnachtsmann erfunden?",
+     "bloecke": [
+      {
+       "typ": "absatz",
+       "text": "Kurze Antwort: Nein – aber die Firma hat sein Bild geprägt wie kaum jemand sonst. Der Weg führt über Amerika. 1823 erschien dort das Gedicht „A Visit from St. Nicholas“: ein rundlicher, fröhlicher Mann mit weißem Bart, der mit dem Rentierschlitten kommt und durch den Kamin steigt."
+      },
+      {
+       "typ": "absatz",
+       "text": "Ab 1862 zeichnete der aus der Pfalz ausgewanderte Thomas Nast den Weihnachtsmann rund 30 Jahre lang für die Zeitschrift Harper's Weekly. Er machte aus der kleinen, elfenhaften Figur einen gemütlichen Bärtigen und färbte den Mantel rot. Rot gab es also schon vorher."
+      },
+      {
+       "typ": "absatz",
+       "text": "1931 beauftragte Coca-Cola den Zeichner Haddon Sundblom. Bis 1964 malte er Werbebilder: groß, warm, menschlich, rot-weiß wie das Firmenlogo. Weil diese Anzeigen jahrzehntelang überall zu sehen waren, wurde genau dieses Bild zum Weltstandard. Coca-Cola selbst sagt heute offen, dass es den Weihnachtsmann nicht erfunden hat. Eine Lektion fürs Unternehmertum: Wer eine Marke mit einem starken Gefühl verknüpft, verkauft mehr als ein Produkt."
+      },
+      {
+       "typ": "skizze",
+       "text": "Drei Stufen: Gedicht, Zeitungszeichnung, Werbekampagne."
+      }
+     ]
+    },
+    {
+     "titel": "Weihnachtsmärkte: Handel mit Tradition",
+     "bloecke": [
+      {
+       "typ": "absatz",
+       "text": "Auch der Weihnachtsmarkt begann ganz nüchtern – als Fleischmarkt. 1384 erlaubte König Wenzel IV. den Bürgern von Bautzen einen jährlichen Fleischmarkt bis in die Weihnachtszeit. Dresden bekam am 19. Oktober 1434 ein Marktprivileg für einen Fleischmarkt an „Heyligen Christs Abendt“. Daraus wurde der Striezelmarkt. Beide Städte streiten freundlich um den Titel: Dresden gilt als ältester beurkundeter, Bautzen als ältester in einer Chronik genannter Weihnachtsmarkt Deutschlands."
+      },
+      {
+       "typ": "absatz",
+       "text": "Heute sind die Märkte ein Wirtschaftsfaktor. Im Dezember 2024 zählte Nürnberg rund 258.000 Übernachtungsgäste, Dresden rund 242.000 – beide Städte lagen im Dezember deutlich weiter vorn als im Jahresschnitt. Und auch die Süßwarenindustrie lebt stark vom Saisongeschäft rund um Advent und Weihnachten."
+      },
+      {
+       "typ": "absatz",
+       "text": "Das große Muster hinter allem: Weihnachten ist kein Fest aus einem Guss. Es ist ein über 1.600 Jahre gewachsenes System aus Religion, Volksbrauch, Politik und Geschäft – jedes Bauteil kam zu einer anderen Zeit dazu."
+      },
+      {
+       "typ": "skizze",
+       "text": "Weihnachten als Baukasten: sechs Teile aus verschiedenen Epochen."
+      },
+      {
+       "typ": "merksatz",
+       "text": "Stell dir einen römischen Kalender (354) vor, auf dem ein Bischof mit Goldmünzen sitzt; er reicht sie an ein Christkind (Luther, 1531), das unter einer Tanne aus Bremen (1570) steht, aus der ein rot-weißer Weihnachtsmann (1931) springt und auf einem Dresdner Fleischmarkt (1434) Stollen verkauft."
+      }
+     ]
+    }
+   ],
+   "woerter": [],
+   "fragen": [
+    {
+     "id": "2026-12-23-1",
+     "frage": "Wo steht die älteste Erwähnung des 25. Dezember als Geburtstag Jesu?",
+     "antwort": "Im römischen Chronographen von 354 (Liste vor 336 entstanden)."
+    },
+    {
+     "id": "2026-12-23-2",
+     "frage": "Welches heidnische Fest fiel im selben Kalender auf den 25. Dezember?",
+     "antwort": "Der Geburtstag des Sonnengottes Sol Invictus zur Wintersonnenwende."
+    },
+    {
+     "id": "2026-12-23-3",
+     "frage": "Warum wanderte die Bescherung vom 6. Dezember auf Heiligabend?",
+     "antwort": "Durch die Reformation: Luther lehnte Heiligenverehrung ab, statt Nikolaus brachte der „Heilige Christ“ bzw. das Christkind die Gaben."
+    },
+    {
+     "id": "2026-12-23-4",
+     "frage": "Aus welchem Jahr stammt der früheste Beleg für einen geschmückten Weihnachtsbaum im Haus – und wo?",
+     "antwort": "1570, in einer Bremer Zunftchronik."
+    },
+    {
+     "id": "2026-12-23-5",
+     "frage": "Wer färbte den Mantel des Weihnachtsmanns schon vor Coca-Cola rot?",
+     "antwort": "Thomas Nast in Harper's Weekly (ab 1862)."
+    },
+    {
+     "id": "2026-12-23-6",
+     "frage": "Warum ist Infineon am 22.12. gefallen?",
+     "antwort": "Neue US-Gesetze sollen den Export moderner KI-Chips nach China erschweren."
+    }
+   ],
+   "quellen": [
+    {
+     "text": "Universität Heidelberg: Wie ist eigentlich das Weihnachtsfest entstanden?",
+     "url": "https://www.uni-heidelberg.de/presse/news08/pm281205-2loe.html"
+    },
+    {
+     "text": "Universität Hamburg: Wer ist eigentlich das Christkind? (2025)",
+     "url": "https://www.uni-hamburg.de/newsroom/im-fokus/2025/1217-christkind.html"
+    },
+    {
+     "text": "Universität Hamburg: Die Entstehung der Nikolaus-Legende (2019)",
+     "url": "https://www.uni-hamburg.de/newsroom/im-fokus/2019/1206-nikolaus-legende.html"
+    },
+    {
+     "text": "waldwissen.net: Geschichte des Weihnachtsbaumes",
+     "url": "https://www.waldwissen.net/de/lernen-und-vermitteln/forstgeschichte/geschichte-des-weihnachtsbaumes"
+    },
+    {
+     "text": "Destatis: Advents- und Weihnachtszeit 2025",
+     "url": "https://www.destatis.de/DE/Themen/Querschnitt/Weihnachten/Advent/_inhalt2025.html"
+    },
+    {
+     "text": "ZDFheute: Weihnachtsbäume werden 2025 teurer",
+     "url": "https://www.zdfheute.de/wirtschaft/tannenbaum-teuer-kosten-weihnachten-weihnachtsbaeume-100.html"
+    },
+    {
+     "text": "The Coca-Cola Company: Haddon Sundblom and the Coca-Cola Santas",
+     "url": "https://www.coca-colacompany.com/about-us/history/haddon-sundblom-and-the-coca-cola-santas.html"
+    },
+    {
+     "text": "t-online: Hat Coca-Cola den Weihnachtsmann erfunden?",
+     "url": "https://www.t-online.de/leben/weihnachten/id_51631640/hat-coca-cola-den-weihnachtsmann-erfunden-.html"
+    },
+    {
+     "text": "LTO: Der Weihnachtsmann und Coca-Cola – wer hat's erfunden?",
+     "url": "https://www.lto.de/recht/hintergruende/h/weihnachtsmann-coca-cola-erfunden-urheber"
+    },
+    {
+     "text": "Travelbook: Bautzen oder Dresden – ältester Weihnachtsmarkt",
+     "url": "https://www.travelbook.de/ziele/staedte/bautzner-wenzelsmarkt-dresdner-striezelmarkt-streit-welcher-ist-der-aelteste-weihnachtsmarkt-deutschlands"
+    },
+    {
+     "text": "ariva.de (dpa-AFX): Aktien Frankfurt Schluss – Weihnachtsrally geht munter weiter (22.12.2026)",
+     "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-weihnachtsrally-geht-12249767"
+    },
+    {
+     "text": "finanzen.net (dpa-AFX): Weihnachtsrally geht munter weiter",
+     "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-weihnachtsrally-geht-munter-weiter-16129684"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22",
+   "datum": "2026-12-22",
+   "titel": "Der Lithium-Ionen-Akku: Wie Strom in die Hosentasche passt",
+   "bereich": "Technik & Erfindungen",
+   "vorspann": [
+    {
+     "typ": "absatz",
+     "text": "Ob Handy, E-Auto oder Heimspeicher: Überall pendeln winzige Lithium-Ionen hin und her. Heute erfährst du, wie ein Akku funktioniert, warum er altert, wann er brennt und warum er so billig wurde."
+    }
+   ],
+   "marktecke": {
+    "titel": "Weihnachtsrally: Warum der DAX kurz vor dem Fest zulegt",
+    "bloecke": [
+     {
+      "typ": "absatz",
+      "text": "Der DAX ist am Montag um 1,26 Prozent auf 25.787 Punkte gestiegen, vor allem dank Auto- und Industriewerten. Händler sprechen von einer Weihnachtsrally: Statistisch steigen Aktien in den Tagen um Weihnachten oft, eine Garantie ist das aber nicht. Weil vor dem Jahreswechsel wenig gehandelt wird, schwanken einzelne Kurse zudem stärker als sonst."
+     }
+    ],
+    "stand": "Stand: 21.12.2026 · Quellen: dpa-AFX (über finanzen.ch), finanzen.at"
+   },
+   "abschnitte": [
+    {
+     "titel": "Der Akku, ohne den nichts läuft",
+     "bloecke": [
+      {
+       "typ": "absatz",
+       "text": "Dein Handy, dein Laptop, der Akkuschrauber, das E-Auto und der Stromspeicher im Keller haben eines gemeinsam: In allen steckt ein Lithium-Ionen-Akku. Kaum eine Erfindung der letzten 50 Jahre hat den Alltag so leise und so gründlich verändert."
+      },
+      {
+       "typ": "absatz",
+       "text": "Die Geschichte beginnt mit einer Krise. In den 1970er-Jahren machte die Ölkrise klar, dass Öl endlich ist. Selbst der Ölkonzern Exxon steckte deshalb Geld in Energieforschung. Dort baute Stanley Whittingham ab 1972 eine Batterie, in der Lithium-Ionen in einem Material aus Titandisulfid Platz fanden. Sie lieferte gut zwei Volt, war aber wegen ihrer Anode aus reinem Lithium-Metall zu explosiv für den Alltag."
+      },
+      {
+       "typ": "absatz",
+       "text": "1980 zeigte John Goodenough, dass eine Kathode aus Kobaltoxid bis zu vier Volt schafft. Akira Yoshino ersetzte 1985 das gefährliche Lithium-Metall durch Kohlenstoff, und damit war der erste alltagstaugliche Akku geboren. 1991 kam er in Japan auf den Markt. 2019 bekamen die drei den Chemie-Nobelpreis; Goodenough war damals 97 und damit der älteste Nobelpreisträger überhaupt."
+      },
+      {
+       "typ": "skizze",
+       "text": "Vier Meilensteine in rund 20 Jahren, belohnt mit dem Nobelpreis 2019."
+      }
+     ]
+    },
+    {
+     "titel": "Das Prinzip: Ionen pendeln hin und her",
+     "bloecke": [
+      {
+       "typ": "absatz",
+       "text": "Eine Akkuzelle hat zwei Elektroden. Die Kathode, der Pluspol, besteht meist aus einem Metalloxid mit Lithium. Die Anode, der Minuspol, besteht meist aus Graphit, also Schichten aus Kohlenstoff. Dazwischen liegen ein flüssiger Elektrolyt, durch den die Ionen schwimmen können, und ein hauchdünner Separator, eine poröse Folie, die verhindert, dass sich Plus und Minus berühren."
+      },
+      {
+       "typ": "absatz",
+       "text": "Beim Laden drückt das Ladegerät Elektronen über den äußeren Stromkreis zur Anode. Gleichzeitig wandern positiv geladene Lithium-Ionen innen durch den Elektrolyten und schieben sich zwischen die Graphitschichten. Fachleute nennen dieses Einlagern Interkalation. Beim Entladen läuft alles rückwärts: Die Ionen wandern zurück zur Kathode, und die Elektronen fließen außen durch dein Gerät und leisten dabei Arbeit."
+      },
+      {
+       "typ": "absatz",
+       "text": "Weil die Ionen nur pendeln und die Elektroden dabei nicht zerfallen, spricht man auch vom Schaukelstuhl-Prinzip. Genau deshalb lässt sich der Akku viele hundert bis tausende Male laden. Merke: Die Ionen sind die Fahrgäste, der Elektrolyt ist ihre Straße, und die Elektronen nehmen den Umweg über dein Gerät."
+      },
+      {
+       "typ": "skizze",
+       "text": "Beim Laden wandern Lithium-Ionen innen zur Anode, die Elektronen fließen außen."
+      }
+     ]
+    },
+    {
+     "titel": "Spannung, Kapazität und die zwei großen Familien",
+     "bloecke": [
+      {
+       "typ": "absatz",
+       "text": "Wie viel Spannung eine Zelle liefert, hängt vor allem vom Material der Kathode ab. Wie viel Energie sie speichert, lässt sich leicht ausrechnen: Energie in Wattstunden gleich Nennspannung mal Kapazität in Amperestunden. Ein Handyakku mit rund 3,9 Volt und 5 Amperestunden speichert also knapp 20 Wattstunden."
+      },
+      {
+       "typ": "absatz",
+       "text": "Im E-Auto werden hunderte bis tausende Zellen in Reihe und parallel geschaltet. Die Reihenschaltung erhöht die Spannung auf mehrere hundert Volt, die Parallelschaltung die Kapazität. So entstehen Akkupakete mit vielen Kilowattstunden."
+      },
+      {
+       "typ": "absatz",
+       "text": "Zwei Zell-Familien dominieren. NMC-Zellen mit Nickel, Mangan und Kobalt liefern etwa 3,6 bis 3,7 Volt und speichern laut Wissenschaftlichem Dienst des Bundestags 200 bis über 300 Wattstunden pro Kilogramm. LFP-Zellen aus Lithium-Eisenphosphat liefern nur etwa 3,2 Volt und bis zu 200 Wattstunden pro Kilogramm, kommen aber ohne Kobalt und Nickel aus, sind günstiger und gelten als robuster. Nach Zahlen der Internationalen Energieagentur hatte LFP 2023 schon etwa 40 Prozent der E-Auto-Verkäufe und rund 80 Prozent der neuen Batteriespeicher erobert."
+      },
+      {
+       "typ": "skizze",
+       "text": "NMC ist leichter, LFP günstiger und ohne Kobalt."
+      }
+     ]
+    },
+    {
+     "titel": "Warum Akkus altern und wie man sie schont",
+     "bloecke": [
+      {
+       "typ": "absatz",
+       "text": "Kein Akku hält ewig. Schon beim ersten Laden bildet sich auf der Anode eine hauchdünne Schutzschicht, die SEI. Sie ist nötig, verbraucht aber Lithium, das danach nicht mehr pendeln kann. Mit der Zeit wächst diese Schicht weiter, und die Kapazität sinkt langsam."
+      },
+      {
+       "typ": "absatz",
+       "text": "Drei Dinge beschleunigen das Altern besonders: Hitze, dauerhaft volle oder sehr leere Akkus und häufiges Laden mit sehr hohen Strömen. Der ADAC nennt etwa 20 bis 40 Grad als Wohlfühlbereich, empfiehlt im Alltag Laden bis ungefähr 80 Prozent und Gleichstrom-Schnellladen eher für lange Fahrten."
+      },
+      {
+       "typ": "absatz",
+       "text": "Damit nichts schiefgeht, überwacht ein Batteriemanagementsystem, kurz BMS, jede Zelle: Spannung, Strom und Temperatur. Geladen wird meist nach dem CC-CV-Verfahren: erst mit konstantem Strom, dann, kurz vor der Ladeschlussspannung, mit konstanter Spannung und sinkendem Strom. Darum lädt dein Handy die letzten Prozent spürbar langsamer."
+      },
+      {
+       "typ": "skizze",
+       "text": "Im Alltag zwischen 20 und 80 Prozent bleiben und Hitze meiden."
+      }
+     ]
+    },
+    {
+     "titel": "Wenn es schiefgeht und warum Akkus billig wurden",
+     "bloecke": [
+      {
+       "typ": "absatz",
+       "text": "Wird der Separator beschädigt, etwa durch einen Sturz, Quetschen, Hitze oder Alterung, berühren sich Plus und Minus innen. Durch eine winzige Stelle fließt ein riesiger Strom, die Zelle erhitzt sich, der brennbare Elektrolyt kann sich entzünden. Diese sich selbst verstärkende Kettenreaktion heißt thermisches Durchgehen. Laut TU Graz können dabei über 1000 Grad entstehen, und im Akkupaket kann eine Zelle die nächste anstecken. Deshalb nie aufgeblähte Akkus laden und beschädigte Akkus nicht in den Hausmüll werfen."
+      },
+      {
+       "typ": "absatz",
+       "text": "Die zweite große Geschichte ist der Preis. Laut Bundestag kostete eine Kilowattstunde Akkukapazität 2010 noch rund 1400 US-Dollar. Laut Analysehaus BloombergNEF waren es 2025 im Schnitt nur noch 108 Dollar pro Kilowattstunde für ein fertiges Paket, LFP-Pakete sogar 81 Dollar. In China lag der Durchschnitt bei 84 Dollar, in Europa gut die Hälfte darüber."
+      },
+      {
+       "typ": "absatz",
+       "text": "Dieser Preissturz um über 90 Prozent ist der Hauptgrund, warum E-Autos und Heimspeicher heute bezahlbar sind. Für Unternehmen zeigt er ein Muster, das du dir merken solltest: Wer in großen Mengen produziert, wird immer billiger, und am Ende entscheidet oft der Preis über ganze Märkte."
+      },
+      {
+       "typ": "skizze",
+       "text": "Akkupakete kosten heute nur noch einen Bruchteil von 2010."
+      },
+      {
+       "typ": "merksatz",
+       "text": "Ein Lithium-Taxi pendelt durch den Elektrolyt-Fluss: Beim Laden fährt es zur Graphit-Anode, beim Entladen zurück zur Kathode, die Elektronen nehmen außen die Brücke durch dein Gerät, und der Separator ist die Leitplanke, die nie brechen darf."
+      }
+     ]
+    }
+   ],
+   "woerter": [],
+   "fragen": [
+    {
+     "id": "2026-12-22-1",
+     "frage": "Warum ersetzte Yoshino die Anode aus Lithium-Metall durch Kohlenstoff?",
+     "antwort": "Weil Lithium-Metall zu reaktiv und explosiv war; Kohlenstoff kann die Ionen sicher einlagern."
+    },
+    {
+     "id": "2026-12-22-2",
+     "frage": "Was wandert beim Laden innen durch den Elektrolyten, und wohin?",
+     "antwort": "Lithium-Ionen, von der Kathode zur Graphit-Anode."
+    },
+    {
+     "id": "2026-12-22-3",
+     "frage": "Wie viel Energie speichert ein Akku mit 3,7 V und 10 Ah?",
+     "antwort": "37 Wattstunden (Spannung mal Kapazität)."
+    },
+    {
+     "id": "2026-12-22-4",
+     "frage": "Nenne je einen Vorteil von NMC und LFP.",
+     "antwort": "NMC: höhere Energiedichte. LFP: günstiger, ohne Kobalt, robuster."
+    },
+    {
+     "id": "2026-12-22-5",
+     "frage": "Was ist thermisches Durchgehen?",
+     "antwort": "Eine sich selbst verstärkende Erhitzung der Zelle, oft nach innerem Kurzschluss, bis zum Brand."
+    },
+    {
+     "id": "2026-12-22-6",
+     "frage": "Was kostete ein Akkupaket 2025 laut BloombergNEF im Schnitt pro kWh?",
+     "antwort": "108 US-Dollar."
+    },
+    {
+     "id": "2026-12-22-7",
+     "frage": "Was versteht man unter einer Weihnachtsrally?",
+     "antwort": "Die statistische Neigung von Aktien, um Weihnachten zu steigen; keine Garantie."
+    }
+   ],
+   "quellen": [
+    {
+     "text": "Nobelprize.org – Pressemitteilung Chemie-Nobelpreis 2019",
+     "url": "https://www.nobelprize.org/prizes/chemistry/2019/press-release/"
+    },
+    {
+     "text": "Nobelprize.org – Popular information 2019",
+     "url": "https://www.nobelprize.org/prizes/chemistry/2019/popular-information/"
+    },
+    {
+     "text": "Tagesspiegel – Chemie-Nobelpreis für Entwickler der Lithium-Ionen-Batterien",
+     "url": "https://www.tagesspiegel.de/wissen/chemie-nobelpreis-fur-entwickler-der-lithium-ionen-batterien-6701791.html"
+    },
+    {
+     "text": "VDE – FAQ Batterien",
+     "url": "https://www.vde.com/topics-de/energy/faq-batterien"
+    },
+    {
+     "text": "Deutscher Bundestag, Wissenschaftliche Dienste – Primär- und Sekundärbatterien (WD 5 - 3000 - 076/25)",
+     "url": "https://www.bundestag.de/resource/blob/1137620/WD-5-076-25.pdf"
+    },
+    {
+     "text": "ADAC – Elektroauto: So schonen Sie den Akku am besten",
+     "url": "https://www.adac.de/rund-ums-fahrzeug/elektromobilitaet/info/elektroauto-akku-schonen/"
+    },
+    {
+     "text": "TU Graz – Warum brennen Batterien?",
+     "url": "https://www.tugraz.at/news/artikel/i-spy-science-warum-brennen-batterien"
+    },
+    {
+     "text": "BloombergNEF – Battery pack prices fall to $108/kWh (2025)",
+     "url": "https://about.bnef.com/insights/commodities/lithium-ion-battery-pack-prices-fall-to-108-per-kilowatt-hour-despite-rising-metal-prices/"
+    },
+    {
+     "text": "finanzen.ch (dpa-AFX) – Aktien Frankfurt Schluss: Die Weihnachtsrally läuft",
+     "url": "https://www.finanzen.ch/nachrichten/aktien/aktien-frankfurt-schluss-die-weihnachtsrally-lauft-1036849595"
+    },
+    {
+     "text": "finanzen.at – Börse Frankfurt: DAX schließt mit Gewinnen",
+     "url": "https://www.finanzen.at/nachrichten/aktien/boerse-frankfurt-dax-schliesst-mit-gewinnen-1036849626"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-21",
+   "datum": "2026-12-21",
+   "titel": "Wintersonnenwende: Warum heute der kürzeste Tag ist",
+   "bereich": "Naturwissenschaft & Medizin",
+   "vorspann": [
+    {
+     "typ": "absatz",
+     "text": "Heute ist der kürzeste Tag des Jahres, und schuld ist eine Schräglage von 23,4 Grad. Du erfährst, warum die Sonne uns im Winter näher ist als im Sommer, die Abende schon heller werden und die Kälte trotzdem erst noch kommt."
+    }
+   ],
+   "marktecke": {
+    "titel": "Wenn kaum jemand handelt",
+    "bloecke": [
+     {
+      "typ": "absatz",
+      "text": "Die Frankfurter Börse öffnet diese Woche nur an drei Tagen, an Heiligabend und am ersten Weihnachtstag ist sie zu. Viele Anleger sind schon im Urlaub. Bei so dünnem Handel können schon einzelne Aufträge die Kurse stärker bewegen als sonst. Ein Kurssprung bei DAX-Aktien sagt dann oft weniger aus."
+     }
+    ],
+    "stand": "Stand: 21.12.2026 · Quellen: dpa-AFX (onvista.de), Deutsche Börse"
+   },
+   "abschnitte": [
+    {
+     "titel": "Heute Abend, 21:50 Uhr",
+     "bloecke": [
+      {
+       "typ": "absatz",
+       "text": "Heute Abend um 21:50 Uhr passiert etwas, das du nicht siehst: Die Nordhalbkugel ist so weit von der Sonne weggeneigt wie nie sonst im Jahr. Das ist die Wintersonnenwende. In der Mitte Deutschlands ist es heute nur knapp 8 Stunden hell. Am längsten Tag im Juni sind es gut 16,5 Stunden."
+      },
+      {
+       "typ": "absatz",
+       "text": "Viele glauben, im Winter sei die Erde weiter von der Sonne entfernt. Das Gegenteil stimmt: Am 3. Januar 2027 kommt sie ihr mit rund 147 Millionen Kilometern am nächsten. Anfang Juli, mitten in unserem Sommer, sind es etwa 152 Millionen Kilometer."
+      },
+      {
+       "typ": "absatz",
+       "text": "Der wahre Grund ist die Schräglage. Die Erdachse ist um 23,4 Grad geneigt und zeigt während des ganzen Umlaufs praktisch in dieselbe Richtung. Im Juni lehnt sich der Norden deshalb zur Sonne hin, im Dezember von ihr weg. In Australien ist es genau umgekehrt: Dort beginnt heute der Sommer."
+      },
+      {
+       "typ": "absatz",
+       "text": "Je weiter nördlich du wohnst, desto stärker spürst du das. München hat heute 8 Stunden und 21 Minuten Tageslicht, Hamburg nur 7 Stunden und 28 Minuten. Nördlich des Polarkreises geht die Sonne gar nicht auf. Dort herrscht Polarnacht."
+      },
+      {
+       "typ": "skizze",
+       "text": "Die Achse kippt nicht hin und her, sie bleibt schräg, während die Erde um die Sonne läuft."
+      }
+     ]
+    },
+    {
+     "titel": "Warum schräges Licht kaum wärmt",
+     "bloecke": [
+      {
+       "typ": "absatz",
+       "text": "Halte eine Taschenlampe senkrecht auf den Tisch: Du siehst einen kleinen, hellen Kreis. Kippst du sie, wird der Fleck lang und blass. Die Lampe leuchtet gleich stark, aber ihr Licht verteilt sich auf mehr Fläche."
+      },
+      {
+       "typ": "absatz",
+       "text": "Genau das passiert heute. In der Mitte Deutschlands steht die Sonne mittags nur gut 15 Grad über dem Horizont, im Juni sind es rund 62 Grad. Ein Lichtbündel von einem Quadratmeter Querschnitt verteilt sich im Juni auf 1,1 Quadratmeter Boden, heute auf knapp vier. Pro Quadratmeter kommt also mittags nur etwa ein Drittel an. Der längere Weg durch die Lufthülle schwächt das Licht zusätzlich."
+      },
+      {
+       "typ": "absatz",
+       "text": "Dazu kommt die kurze Dauer: weniger als halb so viele Stunden Licht wie im Juni. Beides zusammen macht den Winter. Dass die Erde der Sonne im Januar näher ist, bringt zwar knapp 7 Prozent mehr Strahlung als im Juli. Gegen den Effekt der Schräglage kommt das nicht an."
+      },
+      {
+       "typ": "absatz",
+       "text": "Das merkt man auch beim Solarstrom: Solarmodule baut man meist schräg auf, damit das Licht möglichst senkrecht auftrifft. Trotzdem liefern sie im Dezember viel weniger Strom als im Juni, weil die Sonne nur kurz und tief am Himmel steht."
+      },
+      {
+       "typ": "skizze",
+       "text": "Ein Lichtbündel, zwei Einfallswinkel: Im Dezember muss es viermal so viel Boden versorgen wie sein eigener Querschnitt."
+      }
+     ]
+    },
+    {
+     "titel": "Das Rätsel der hellen Abende",
+     "bloecke": [
+      {
+       "typ": "absatz",
+       "text": "Vielleicht ist es dir auf dem Heimweg schon aufgefallen: Abends wird es bereits wieder später dunkel. Der früheste Sonnenuntergang war schon um den 13. Dezember. Morgens wird es dagegen noch bis etwa zum 30. Dezember später hell. Der kürzeste Tag liegt dazwischen."
+      },
+      {
+       "typ": "absatz",
+       "text": "Der Grund: Die Sonne ist keine genaue Uhr. Ihr Höchststand verschiebt sich im Dezember jeden Tag um rund eine halbe Minute nach hinten. Vom 12. Dezember bis Silvester macht das rund neun Minuten aus. Auf- und Untergang rutschen mit."
+      },
+      {
+       "typ": "absatz",
+       "text": "Dahinter stecken zwei Ursachen. Erstens läuft die Erde auf einer leicht elliptischen Bahn und ist in Sonnennähe schneller, etwa 30,3 statt 29,3 Kilometer pro Sekunde. Zweitens wirkt auch hier die schräge Achse. Das Wort Sonnenwende passt trotzdem: Um diesen Tag herum ändert sich die Mittagshöhe der Sonne kaum noch, dann kehrt sie um. Den Unterschied zwischen Sonnenzeit und Uhrzeit nennt man Zeitgleichung. Er kann gut eine Viertelstunde betragen."
+      },
+      {
+       "typ": "skizze",
+       "text": "Aufgang und Untergang wandern beide nach hinten, deshalb gewinnt zuerst der Abend."
+      }
+     ]
+    },
+    {
+     "titel": "Warum die größte Kälte erst noch kommt",
+     "bloecke": [
+      {
+       "typ": "absatz",
+       "text": "Ab morgen bekommen wir wieder mehr Licht, anfangs nur Sekunden pro Tag. Trotzdem ist der Januar im Schnitt kälter als der Dezember: 0,9 statt 1,8 Grad im deutschen Mittel der Jahre 1991 bis 2020."
+      },
+      {
+       "typ": "absatz",
+       "text": "Das liegt an der Trägheit. Boden und vor allem Meere speichern Wärme und geben sie langsam ab. Solange mehr Wärme verloren geht als ankommt, sinkt die Temperatur weiter, auch wenn die Sonne schon wieder zulegt. Erst wenn sich beides ausgleicht, ist der Tiefpunkt erreicht. Fachleute nennen das jahreszeitliche Verzögerung."
+      },
+      {
+       "typ": "absatz",
+       "text": "Dasselbe Prinzip gibt es in der Technik: Ein großer beheizter Behälter reagiert auch erst mit Verspätung, wenn du die Heizleistung änderst. Wer dann ungeduldig nachregelt, schießt über das Ziel hinaus. Im Sommer gilt dasselbe andersherum: Am längsten hell ist es im Juni, am heißesten meist erst im Juli oder August."
+      },
+      {
+       "typ": "skizze",
+       "text": "Die Temperatur folgt dem Tageslicht wie ein träger Regelkreis."
+      }
+     ]
+    },
+    {
+     "titel": "Ein Schatten vermisst die Welt",
+     "bloecke": [
+      {
+       "typ": "absatz",
+       "text": "Um 240 vor Christus machte der Gelehrte Eratosthenes aus der Sonnenwende ein Messgerät. Er wusste: Am längsten Tag des Jahres steht die Sonne in Syene, dem heutigen Assuan, mittags senkrecht. Sie soll sich dort sogar in einem tiefen Brunnen gespiegelt haben. In Alexandria warf ein Stab zur selben Zeit aber einen Schatten."
+      },
+      {
+       "typ": "absatz",
+       "text": "Der Winkel betrug 7,2 Grad, ein Fünfzigstel eines Kreises. Also musste der Erdumfang fünfzigmal so groß sein wie der Abstand der beiden Städte. Je nach Umrechnung kommen etwa 40.000 bis 42.000 Kilometer heraus, tatsächlich sind es rund 40.000. Wie genau er wirklich lag, ist umstritten, denn niemand weiß sicher, wie lang sein Längenmaß, das Stadion, war."
+      },
+      {
+       "typ": "absatz",
+       "text": "Auch die Schräglage selbst ist nicht fest. Laut NASA pendelt sie in etwa 41.000 Jahren zwischen 22,1 und 24,5 Grad. Solche langsamen Schwankungen haben den Wechsel der Eiszeiten mitbestimmt. Die heutige schnelle Erwärmung erklären sie laut NASA nicht."
+      },
+      {
+       "typ": "skizze",
+       "text": "Zwei Städte, ein Schatten und etwas Geometrie reichten für den Umfang der Erde."
+      },
+      {
+       "typ": "merksatz",
+       "text": "Stell dir vor deiner Haustür einen schiefen Globus vor, der vor der Sonne zurückweicht, daneben eine Taschenlampe mit langem, blassem Lichtfleck: Nicht der Abstand macht den Winter, sondern die Schräglage von 23,4 Grad."
+      }
+     ]
+    }
+   ],
+   "woerter": [],
+   "fragen": [
+    {
+     "id": "2026-12-21-1",
+     "frage": "Warum haben wir Winter, obwohl die Erde der Sonne Anfang Januar am nächsten ist?",
+     "antwort": "Weil die Erdachse um 23,4° geneigt ist: Der Norden ist weggeneigt, das Licht kommt flach und nur kurz."
+    },
+    {
+     "id": "2026-12-21-2",
+     "frage": "Warum wärmt flaches Licht weniger?",
+     "antwort": "Dieselbe Lichtmenge verteilt sich auf mehr Boden: 1 m² Lichtbündel trifft heute mittags auf etwa 4 m²."
+    },
+    {
+     "id": "2026-12-21-3",
+     "frage": "Warum wird es abends schon vor dem 21. Dezember wieder später dunkel?",
+     "antwort": "Der Sonnenhöchststand verschiebt sich täglich nach hinten (Zeitgleichung), Auf- und Untergang rutschen mit."
+    },
+    {
+     "id": "2026-12-21-4",
+     "frage": "Warum ist der Januar im Schnitt kälter als der Dezember?",
+     "antwort": "Boden und Meere speichern Wärme. Die Temperatur sinkt weiter, solange mehr Wärme verloren geht als ankommt."
+    },
+    {
+     "id": "2026-12-21-5",
+     "frage": "Wie bestimmte Eratosthenes den Erdumfang?",
+     "antwort": "Schattenwinkel in Alexandria 7,2° = 1/50 Kreis, also 50 × Abstand Alexandria–Syene."
+    },
+    {
+     "id": "2026-12-21-6",
+     "frage": "Warum können Kurse rund um Weihnachten stärker schwanken?",
+     "antwort": "Weil der Handel dünn ist: Bei wenigen Käufern und Verkäufern bewegen schon einzelne Aufträge den Preis."
+    }
+   ],
+   "quellen": [
+    {
+     "text": "Royal Museums Greenwich: When is the winter solstice?",
+     "url": "https://www.rmg.co.uk/stories/time/when-winter-solstice-shortest-day"
+    },
+    {
+     "text": "Stuttgarter Zeitung: Wintersonnenwende 2026",
+     "url": "https://www.stuttgarter-zeitung.de/panorama/wintersonnenwende-2026-wann-werden-die-tage-wieder-laenger-79853725.html"
+    },
+    {
+     "text": "DLR: Warum ist es bei uns im Januar nicht kuschelig warm?",
+     "url": "https://www.dlr.de/de/next/raumfahrt/universum/42-astronomische-fragen/warum-war-ist-es-bei-uns-im-januar-nicht-kuschelig-warm"
+    },
+    {
+     "text": "Spektrum: Erde in Sonnennähe",
+     "url": "https://www.spektrum.de/news/erde-in-sonnennaehe-warum-die-supersonne-keinen-sommer-bringt/2303257"
+    },
+    {
+     "text": "Spektrum: Wie ändert sich die Tageslänge mit der Wintersonnenwende?",
+     "url": "https://www.spektrum.de/frage/wie-aendert-sich-die-tageslaenge-mit-der-wintersonnenwende/1526997"
+    },
+    {
+     "text": "Deutscher Wetterdienst: Die Asymmetrie des Sonnenauf- und -untergangs",
+     "url": "https://www.wetterdienst.de/Deutschlandwetter/Thema_des_Tages/845/die-asymmetrie-des-sonnenauf-und-untergangs"
+    },
+    {
+     "text": "DWD: Deutschlandwetter im Januar 2024 (Mittelwert Januar)",
+     "url": "https://www.dap.rlp.de/Internet/global/themen.nsf/06e1962ae5c937bac12586c6004f8b45/2dd836617e0d06e7c1258ab400473c9a/$FILE/2024-01-30%20Deutschlandwetter%20Januar%202024.pdf"
+    },
+    {
+     "text": "DWD: Deutschlandwetter im Dezember 2025 (Mittelwert Dezember)",
+     "url": "https://www.wetterdienst.de/Deutschlandwetter/Thema_des_Tages/6429/deutschlandwetter-im-dezember-2025"
+    },
+    {
+     "text": "American Institute of Physics: Why the coldest days are still to come",
+     "url": "https://www.aip.org/inside-science/solstice-shmolstice-why-the-coldest-days-are-still-to-come"
+    },
+    {
+     "text": "Spektrum: Der Erfinder der Geographie (Eratosthenes)",
+     "url": "https://www.spektrum.de/wissen/der-erfinder-der-geographie/1646030"
+    },
+    {
+     "text": "Planet Wissen: Eratosthenes",
+     "url": "https://www.planet-wissen.de/gesellschaft/ordnungssysteme/kartografie_das_gesicht_der_erde/pwieeratosthenesgeniederantike100.html"
+    },
+    {
+     "text": "NASA: Milankovitch (Orbital) Cycles and Their Role in Earth's Climate",
+     "url": "https://science.nasa.gov/science-research/earth-science/milankovitch-orbital-cycles-and-their-role-in-earths-climate/"
+    },
+    {
+     "text": "NASA: Why Milankovitch Cycles Can't Explain Earth's Current Warming",
+     "url": "https://science.nasa.gov/science-research/earth-science/climate-science/why-milankovitch-orbital-cycles-cant-explain-earths-current-warming/"
+    },
+    {
+     "text": "Planet Wissen: Sonnenwende in der Arktis",
+     "url": "https://www.planet-wissen.de/natur/polarregionen/arktis/arktis-sonnenwende-100.html"
+    },
+    {
+     "text": "dpa-AFX via onvista: Wochenausblick (18.12.2026)",
+     "url": "https://www.onvista.de/news/2026/12-18-wochenausblick-letzte-chance-fuer-dax-endspurt-feiertags-schwankungen-moeglich-0-10-26594564"
+    },
+    {
+     "text": "Deutsche Börse: Handelskalender 2026",
+     "url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/4481272/0b9e7b9077d51d574b42224af5f425c9/data/deutsche-Boerse-Handelskalender-2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-19",
+   "datum": "2026-12-19",
+   "titel": "Wie ein Gesetz entsteht – vom Entwurf bis zum Bundesgesetzblatt",
+   "bereich": "Politik & Gesellschaft",
+   "vorspann": [
+    {
+     "typ": "absatz",
+     "text": "Jedes Jahr beschließt Deutschland rund hundert neue Bundesgesetze, vom Mindestlohn bis zum Arbeitsschutz. Heute schauen wir in die Maschine hinein: wer einen Entwurf schreibt, wer mitreden darf und wann ein Gesetz wirklich gilt."
+    }
+   ],
+   "marktecke": {
+    "titel": "Warum der Käufer verliert",
+    "bloecke": [
+     {
+      "typ": "absatz",
+      "text": "Der DAX schloss am Freitag 1,15 Prozent höher bei 25.465 Punkten, die Woche brachte ein kleines Plus von 0,6 Prozent. Die MTU-Aktie fiel dagegen fast 9 Prozent: MTU prüft ein Übernahmeangebot für den britischen Konzern Melrose. Anleger fürchten oft, dass ein Käufer in einem Bieterwettstreit zu viel bezahlt."
+     }
+    ],
+    "stand": "Stand: 18.12.2026 · Quellen: dpa-AFX (ariva.de), aktiencheck.de"
+   },
+   "abschnitte": [
+    {
+     "titel": "Wer darf ein Gesetz vorschlagen?",
+     "bloecke": [
+      {
+       "typ": "absatz",
+       "text": "Ein Gesetz beginnt fast nie im Plenarsaal, sondern an einem Schreibtisch in einem Ministerium. Das Grundgesetz gibt drei Stellen das Recht, einen Gesetzentwurf einzubringen: der Bundesregierung, dem Bundesrat und dem Bundestag selbst. Aus der Mitte des Bundestags braucht es dafür mindestens eine Fraktion oder fünf Prozent der Abgeordneten."
+      },
+      {
+       "typ": "absatz",
+       "text": "In der Praxis dominiert die Regierung. In der laufenden 21. Wahlperiode wurden bis Mitte Dezember 2026 laut Bundestagsstatistik 466 Gesetzentwürfe eingebracht, davon 271 von der Bundesregierung. Von den 202 bereits verkündeten Gesetzen stammen 177 aus der Regierung. Der Grund: Ministerien haben Tausende Fachleute, die Paragrafen formulieren und Folgen durchrechnen können."
+      },
+      {
+       "typ": "absatz",
+       "text": "Bevor das Kabinett zustimmt, schreibt das zuständige Ministerium einen Referentenentwurf. Andere Ministerien, Länder und Verbände dürfen Stellung nehmen, zum Beispiel Handwerkskammern, Gewerkschaften oder Industrieverbände. Hier wird oft schon heftig um Details gerungen, lange bevor die Öffentlichkeit davon erfährt."
+      },
+      {
+       "typ": "skizze",
+       "text": "Drei Türen führen in den Bundestag, doch die meisten Gesetze kommen durch die Tür der Regierung."
+      }
+     ]
+    },
+    {
+     "titel": "Drei Lesungen und die Arbeit in den Ausschüssen",
+     "bloecke": [
+      {
+       "typ": "absatz",
+       "text": "Ein Entwurf der Regierung geht zuerst an den Bundesrat, die Vertretung der 16 Länder. Er hat in der Regel sechs Wochen Zeit für eine Stellungnahme. Erst danach landet der Entwurf im Bundestag."
+      },
+      {
+       "typ": "absatz",
+       "text": "Dort wird er in drei Lesungen beraten. In der ersten Lesung wird er vorgestellt und an einen oder mehrere Ausschüsse überwiesen. Die eigentliche Arbeit passiert in diesen Fachausschüssen: Abgeordnete laden Sachverständige zu Anhörungen ein, prüfen Einwände und ändern Formulierungen. Ein Ausschuss hat die Federführung und schreibt am Ende eine Beschlussempfehlung."
+      },
+      {
+       "typ": "absatz",
+       "text": "In der zweiten Lesung debattiert das Plenum diese Fassung, Änderungsanträge sind noch möglich. In der dritten Lesung folgt die Schlussabstimmung. Wenn du abends im Fernsehen eine hitzige Bundestagsdebatte siehst, ist das meist die sichtbare Spitze monatelanger Ausschussarbeit."
+      },
+      {
+       "typ": "skizze",
+       "text": "Der Weg durch den Bundestag: erste Lesung, Ausschuss, zweite und dritte Lesung."
+      }
+     ]
+    },
+    {
+     "titel": "Die Länder reden mit: Zustimmung oder Einspruch",
+     "bloecke": [
+      {
+       "typ": "absatz",
+       "text": "Hat der Bundestag das Gesetz beschlossen, kommt der Bundesrat ein zweites Mal ins Spiel. Jetzt entscheidet die Art des Gesetzes, wie viel Macht die Länder haben."
+      },
+      {
+       "typ": "absatz",
+       "text": "Bei einem Zustimmungsgesetz muss der Bundesrat ausdrücklich Ja sagen, sonst ist das Gesetz gescheitert. Das gilt etwa, wenn Finanzen der Länder oder ihre Verwaltung betroffen sind, und immer bei Änderungen des Grundgesetzes. Für eine Verfassungsänderung braucht es sogar eine Zweidrittelmehrheit in Bundestag und Bundesrat."
+      },
+      {
+       "typ": "absatz",
+       "text": "Alle anderen sind Einspruchsgesetze. Hier kann der Bundesrat nur bremsen: Er kann Einspruch einlegen, den der Bundestag aber mit einer ausreichenden Mehrheit überstimmen kann. In der 21. Wahlperiode waren bisher 69 der 202 verkündeten Gesetze zustimmungsbedürftig, also gut ein Drittel. Deshalb achtet jede Bundesregierung genau darauf, wie die Mehrheiten im Bundesrat aussehen."
+      },
+      {
+       "typ": "skizze",
+       "text": "Zustimmungsgesetz gegen Einspruchsgesetz: Beim einen haben die Länder ein Veto, beim anderen nur eine Bremse."
+      }
+     ]
+    },
+    {
+     "titel": "Der Vermittlungsausschuss: Kompromiss im kleinen Kreis",
+     "bloecke": [
+      {
+       "typ": "absatz",
+       "text": "Sind sich Bundestag und Bundesrat uneinig, gibt es eine Art Schlichtungsstelle: den Vermittlungsausschuss. Er hat 32 Mitglieder, je 16 aus Bundestag und Bundesrat, jedes Land schickt einen Vertreter. Die Mitglieder des Bundesrats sind dabei laut Grundgesetz nicht an Weisungen gebunden."
+      },
+      {
+       "typ": "absatz",
+       "text": "Der Bundesrat kann den Ausschuss binnen drei Wochen nach dem Bundestagsbeschluss anrufen, bei Zustimmungsgesetzen auch Bundestag und Bundesregierung. Der Ausschuss sucht einen Kompromiss und legt einen Einigungsvorschlag vor, über den dann beide Kammern abstimmen. Erst wenn die Vermittlung bei einem Einspruchsgesetz erfolglos bleibt, kann der Bundesrat binnen zwei Wochen Einspruch einlegen."
+      },
+      {
+       "typ": "absatz",
+       "text": "Wie oft passiert das? In der gesamten 20. Wahlperiode von 2021 bis 2025 wurde der Ausschuss laut Bundestag zwölfmal angerufen, bei 329 verkündeten Gesetzen. Er ist also die Ausnahme, nicht die Regel. Weil seine Beratungen nicht öffentlich sind, entstehen dort aber oft die entscheidenden Kompromisse."
+      },
+      {
+       "typ": "skizze",
+       "text": "Bundestag und Bundesrat schicken je 16 Mitglieder an einen Tisch."
+      }
+     ]
+    },
+    {
+     "titel": "Unterschrift, Verkündung und ab wann es gilt",
+     "bloecke": [
+      {
+       "typ": "absatz",
+       "text": "Ist das Gesetz zustande gekommen, unterschreiben zuerst der Bundeskanzler und der zuständige Minister, das nennt man Gegenzeichnung. Dann prüft der Bundespräsident, ob das Verfahren korrekt lief und das Gesetz nicht offenkundig gegen das Grundgesetz verstößt. Erst danach fertigt er es aus, also unterschreibt er es."
+      },
+      {
+       "typ": "absatz",
+       "text": "Danach wird das Gesetz im Bundesgesetzblatt verkündet. Seit dem 1. Januar 2023 erscheint es nur noch elektronisch auf recht.bund.de, und diese digitale Fassung ist die einzig verbindliche. Steht im Gesetz kein eigenes Datum, tritt es am 14. Tag nach der Ausgabe in Kraft."
+      },
+      {
+       "typ": "absatz",
+       "text": "Das ist nicht nur Theorie. Gesetze wie das Arbeitsschutzgesetz oder das Gebäudeenergiegesetz bestimmen ganz konkret, wie in Betrieben gearbeitet und gebaut wird. Wer eine Firma führt, muss solche Änderungen früh erkennen. Und wer glaubt, ein Gesetz verletze das Grundgesetz, kann es später vom Bundesverfassungsgericht prüfen lassen."
+      },
+      {
+       "typ": "skizze",
+       "text": "Die letzten Stationen: Gegenzeichnung, Bundespräsident, Bundesgesetzblatt, Inkrafttreten."
+      },
+      {
+       "typ": "merksatz",
+       "text": "Stell dir einen Brief vor, der durch fünf Türen muss: Ministerium schreibt, Bundesrat liest, Bundestag liest dreimal, Länder sagen Ja oder Einspruch, Präsident unterschreibt – und nach 14 Tagen gilt er."
+      }
+     ]
+    }
+   ],
+   "woerter": [],
+   "fragen": [
+    {
+     "id": "2026-12-19-1",
+     "frage": "Welche drei Stellen dürfen in Deutschland einen Gesetzentwurf einbringen?",
+     "antwort": "Bundesregierung, Bundesrat und Bundestag (eine Fraktion oder 5 % der Abgeordneten)."
+    },
+    {
+     "id": "2026-12-19-2",
+     "frage": "Wie viele Lesungen hat ein Gesetz im Bundestag, und wo passiert die Hauptarbeit?",
+     "antwort": "Drei Lesungen; die Hauptarbeit passiert in den Fachausschüssen."
+    },
+    {
+     "id": "2026-12-19-3",
+     "frage": "Was ist der Unterschied zwischen Zustimmungs- und Einspruchsgesetz?",
+     "antwort": "Beim Zustimmungsgesetz muss der Bundesrat Ja sagen (Veto), beim Einspruchsgesetz kann der Bundestag den Einspruch überstimmen."
+    },
+    {
+     "id": "2026-12-19-4",
+     "frage": "Wie ist der Vermittlungsausschuss zusammengesetzt?",
+     "antwort": "32 Mitglieder: je 16 aus Bundestag und Bundesrat."
+    },
+    {
+     "id": "2026-12-19-5",
+     "frage": "Ab wann gilt ein Gesetz, wenn kein Datum drinsteht – und wo wird es seit 2023 verkündet?",
+     "antwort": "Am 14. Tag nach Ausgabe des Bundesgesetzblatts, das seit 1.1.2023 nur noch elektronisch erscheint (recht.bund.de)."
+    },
+    {
+     "id": "2026-12-19-6",
+     "frage": "Warum fiel die MTU-Aktie am 18.12.2026 fast 9 %?",
+     "antwort": "MTU prüft eine Übernahme von Melrose; Anleger fürchten, im Bieterwettstreit zu viel zu bezahlen."
+    }
+   ],
+   "quellen": [
+    {
+     "text": "Deutscher Bundestag: Der Weg der Gesetzgebung",
+     "url": "https://www.bundestag.de/parlament/aufgaben/gesetzgebung_neu/gesetzgebung/weg-255468"
+    },
+    {
+     "text": "Deutscher Bundestag: Statistik Gesetzgebung 21. Wahlperiode",
+     "url": "https://www.bundestag.de/resource/blob/1067756/gesetzgebung_wp21.pdf"
+    },
+    {
+     "text": "Deutscher Bundestag: Statistik Gesetzgebung 20. Wahlperiode",
+     "url": "https://www.bundestag.de/resource/blob/870008/37b3d9f6f4648e7dbdbb7d95e9606a01/gesetzgebung_wp20.pdf"
+    },
+    {
+     "text": "Grundgesetz Art. 77 (gesetze-im-internet.de)",
+     "url": "https://www.gesetze-im-internet.de/gg/art_77.html"
+    },
+    {
+     "text": "Deutscher Bundestag Glossar: Einspruchsgesetz",
+     "url": "https://www.bundestag.de/services/glossar/einspruchsgesetz-247388"
+    },
+    {
+     "text": "Deutscher Bundestag Glossar: Vermittlungsausschuss",
+     "url": "https://www.bundestag.de/services/glossar/verm_aussch-245554"
+    },
+    {
+     "text": "bpb: Wie ein Gesetz entsteht",
+     "url": "https://www.bpb.de/themen/politisches-system/24-deutschland/40463/wie-ein-gesetz-entsteht/"
+    },
+    {
+     "text": "IHK Hannover: Das Bundesgesetzblatt ist jetzt digital",
+     "url": "https://www.ihk.de/hannover/hauptnavigation/recht/aktuell3/das-bundesgesetzblatt-ist-jetzt-digital-5681532"
+    },
+    {
+     "text": "dpa-AFX via ARIVA: Dax knüpft an Vortagserholung an – Wochenplus (18.12.2026)",
+     "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-knuepft-an-12246820"
+    },
+    {
+     "text": "aktiencheck.de: DAX-Analyse des Tages 18.12.2026",
+     "url": "https://aktiencheck.de/artikel/dax-analyse-des-tages-2026-12-18"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-18",
+   "datum": "2026-12-18",
+   "titel": "James Watt: Wie ein Reparaturauftrag die Welt veränderte",
+   "bereich": "Geschichte",
+   "vorspann": [
+    {
+     "typ": "absatz",
+     "text": "1764 sollte ein junger Mechaniker in Glasgow nur ein kaputtes Lehrmodell reparieren. Daraus wurde die Dampfmaschine, die die Industrielle Revolution antrieb – und nebenbei der Urahn der Regelungstechnik."
+    }
+   ],
+   "marktecke": {
+    "titel": "Zinsen rauf – und der DAX steigt?",
+    "bloecke": [
+     {
+      "typ": "absatz",
+      "text": "Die EZB hat gestern den Einlagenzins von 2,5 auf 2,75 Prozent angehoben, zum dritten Mal in diesem Jahr. Trotzdem legte der DAX gut 1 Prozent zu und stand wieder über 25.000 Punkten. Der Grund: Die Erhöhung war erwartet, also schon im Kurs eingepreist. Rückenwind kam von Chip- und KI-Werten."
+     }
+    ],
+    "stand": "Stand: 17.12.2026 · Quellen: dpa-AFX (via ariva.de), cash-online"
+   },
+   "abschnitte": [
+    {
+     "titel": "Ein Modell, das nicht funktionierte",
+     "bloecke": [
+      {
+       "typ": "absatz",
+       "text": "Glasgow, 1764. Die Universität gibt dem 28-jährigen Instrumentenbauer James Watt einen Auftrag: Er soll ein Modell einer Dampfmaschine reparieren. Ein ganz normaler Reparaturauftrag."
+      },
+      {
+       "typ": "absatz",
+       "text": "Das Modell war eine Newcomen-Maschine. Thomas Newcomen hatte sie 1712 gebaut, um Wasser aus Kohlebergwerken zu pumpen. Ohne Pumpen liefen die tiefen Schächte voll. Das Prinzip: Dampf strömt in einen Zylinder, dann wird kaltes Wasser eingespritzt. Der Dampf kondensiert, es entsteht Unterdruck, und der Luftdruck drückt den Kolben nach unten. Über einen großen Balken hebt das die Pumpe im Schacht."
+      },
+      {
+       "typ": "absatz",
+       "text": "Watt merkte bald: Die Maschine funktioniert schon, aber sie verschwendet riesige Mengen Kohle. Bei jedem Hub kühlt das eingespritzte Wasser den ganzen Zylinder ab. Beim nächsten Hub muss frischer Dampf ihn erst wieder aufheizen, bevor er arbeiten kann."
+      },
+      {
+       "typ": "absatz",
+       "text": "Für Watt war das eine Rechenaufgabe: Wo geht die Energie verloren, und wie halte ich sie im System? Diese Frage stellt man bis heute bei jeder Maschine, vom Kühlschrank bis zum Kraftwerk."
+      },
+      {
+       "typ": "skizze",
+       "text": "So arbeitete Newcomens Maschine: Der Zylinder wurde mit jedem Hub erst heiß und dann wieder kalt."
+      }
+     ]
+    },
+    {
+     "titel": "Die Idee: Kühlen woanders",
+     "bloecke": [
+      {
+       "typ": "absatz",
+       "text": "Warum ist Dampf überhaupt so stark? Wenn Wasser verdampft, braucht es etwa 1.600-mal so viel Platz wie vorher. Umgekehrt schrumpft Dampf beim Abkühlen fast auf nichts zusammen. Genau diesen Volumensprung nutzten alle frühen Dampfmaschinen, um Unterdruck zu erzeugen."
+      },
+      {
+       "typ": "absatz",
+       "text": "Watts Lösung klingt heute fast banal: Er trennte die beiden Aufgaben. Der Zylinder bleibt immer heiß, und der Dampf wird in einem eigenen Gefäß daneben abgekühlt, dem Kondensator. Zusätzlich umgab er den Zylinder mit einem Dampfmantel, damit er nicht auskühlt."
+      },
+      {
+       "typ": "absatz",
+       "text": "Am 5. Januar 1769 erhielt Watt dafür ein Patent. Der Titel lautete sinngemäß: eine neue Methode, den Verbrauch von Dampf und Brennstoff zu senken. Der Effekt war gewaltig. Je nach Quelle brauchte seine Maschine rund zwei Drittel bis drei Viertel weniger Kohle als Newcomens für dieselbe Arbeit."
+      },
+      {
+       "typ": "absatz",
+       "text": "Der Wirkungsgrad lag trotzdem nur bei wenigen Prozent. Der größte Teil der Energie ging weiter als Wärme verloren. Aber für Bergwerke war die Ersparnis ein riesiger Unterschied."
+      },
+      {
+       "typ": "skizze",
+       "text": "Mit getrenntem Kondensator bleibt der Zylinder heiß – und die Maschine braucht nur einen Bruchteil der Kohle."
+      }
+     ]
+    },
+    {
+     "titel": "Erfinder trifft Unternehmer",
+     "bloecke": [
+      {
+       "typ": "absatz",
+       "text": "Eine gute Idee allein macht noch kein Geschäft. Watt brauchte Jahre, bis aus dem Prinzip eine zuverlässige Maschine wurde. Sein erster Geldgeber, John Roebuck, sicherte sich dafür zwei Drittel der Rechte."
+      },
+      {
+       "typ": "absatz",
+       "text": "Der Durchbruch kam 1775 mit Matthew Boulton, einem Fabrikanten aus Birmingham. In seinem Werk in Soho bauten die beiden die Firma Boulton & Watt auf. Boulton hatte Kapital, Werkstätten und Kontakte, Watt die Technik."
+      },
+      {
+       "typ": "absatz",
+       "text": "Ihr Geschäftsmodell war schlau: Die Gebühr richtete sich nach dem Brennstoff, den der Kunde einsparte. So musste niemand dem neuen Ding blind vertrauen – der Nutzen war messbar. Ab 1781 lieferten Watts Maschinen auch Drehbewegung. Damit konnten sie nicht mehr nur pumpen, sondern ganze Fabriken antreiben, etwa Baumwollspinnereien."
+      },
+      {
+       "typ": "absatz",
+       "text": "1784 kaufte man in London die Albion Mill, eine Getreidemühle. Sie gilt als erste große Fabrik, die komplett mit Dampfkraft lief. Für Unternehmer war das ein Signal: Eine Fabrik musste nicht mehr an einem Fluss mit Wasserrad stehen. Sie konnte dorthin, wo Kohle, Arbeiter und Kunden waren."
+      },
+      {
+       "typ": "skizze",
+       "text": "Boulton & Watt verkauften nicht nur Maschinen, sondern ein Versprechen: Bezahlt wurde nach der eingesparten Kohle."
+      }
+     ]
+    },
+    {
+     "titel": "Der Fliehkraftregler: Automatisierung 1788",
+     "bloecke": [
+      {
+       "typ": "absatz",
+       "text": "Eine Fabrik braucht gleichmäßigen Takt. Läuft die Maschine mal zu schnell und mal zu langsam, reißen Fäden oder Maschinen laufen unrund. Watt übernahm deshalb eine Idee aus Windmühlen und baute 1788 einen Fliehkraftregler an seine Maschinen."
+      },
+      {
+       "typ": "absatz",
+       "text": "So funktioniert er: Zwei Metallkugeln drehen sich mit der Maschine. Wird sie schneller, fliegen die Kugeln durch die Fliehkraft nach außen und schließen über ein Gestänge das Dampfventil ein Stück. Wird sie langsamer, sinken die Kugeln und das Ventil öffnet wieder."
+      },
+      {
+       "typ": "absatz",
+       "text": "Das ist ein Regelkreis: Istwert messen, mit dem Sollwert vergleichen, Stellgröße nachführen. Heute erledigen das Sensoren, eine SPS und ein Frequenzumrichter. Das Prinzip ist dasselbe wie 1788."
+      },
+      {
+       "typ": "absatz",
+       "text": "Dieselbe Logik begegnet uns ständig, zum Beispiel bei der Heizung. Ein Temperaturfühler misst, der Regler vergleicht, ein Ventil stellt nach. Watts Kugeln haben also direkte Nachfahren in modernen Geräten und Maschinen."
+      },
+      {
+       "typ": "skizze",
+       "text": "Der Fliehkraftregler misst die Drehzahl und stellt das Dampfventil selbst nach – ein geschlossener Regelkreis."
+      }
+     ]
+    },
+    {
+     "titel": "Was davon heute noch übrig ist",
+     "bloecke": [
+      {
+       "typ": "absatz",
+       "text": "1785 lief in Deutschland die erste Dampfmaschine nach Watts Bauart: am König-Friedrich-Schacht bei Hettstedt im Mansfelder Kupferbergbau. Sie pumpte Grubenwasser aus rund 100 Metern Tiefe."
+      },
+      {
+       "typ": "absatz",
+       "text": "1800 lief Watts Patent aus. Um diese Zeit gab es in Großbritannien schon über 2.500 Dampfmaschinen, fast 500 davon von Boulton & Watt. In Frankreich waren es weniger als 200. Dampf trieb bald Lokomotiven und Schiffe an, Städte wuchsen um die Fabriken."
+      },
+      {
+       "typ": "absatz",
+       "text": "Watt selbst steckt bis heute in deinem Alltag. Er führte die Pferdestärke als Leistungsmaß ein, um seine Maschinen mit Pferden vergleichbar zu machen. Und die Einheit Watt, die auf jedem Motor-Typenschild steht, ist nach ihm benannt. Auch viele Kraftwerke erzeugen Strom bis heute mit Dampf, nur eben mit Turbinen statt Kolben."
+      },
+      {
+       "typ": "absatz",
+       "text": "Watt lebte von 1736 bis 1819. Gegen Ende des 19. Jahrhunderts benannten britische Wissenschaftler die Leistungseinheit nach ihm, 1960 wurde sie Teil des Internationalen Einheitensystems SI."
+      },
+      {
+       "typ": "absatz",
+       "text": "Die Lehre für dich: Watt hat nichts komplett Neues erfunden. Er hat eine bestehende Maschine genau verstanden und gezielt verbessert – Modernisierung statt Neubau."
+      },
+      {
+       "typ": "skizze",
+       "text": "Von der Reparatur 1764 bis zum Patentende 1800: In gut drei Jahrzehnten wurde Dampfkraft zum Motor der Industrie."
+      },
+      {
+       "typ": "merksatz",
+       "text": "Bild: Ein schottischer Mechaniker im Karorock sitzt auf einer dampfenden Kanne (1769). Neben ihm steht ein eiskalter Eimer, der Kondensator, mit dem er die Kanne nie berührt. Über ihm kreisen zwei Kugeln wie ein Karussell und drehen am Ventil (1788). Merksatz: Kühl woanders, dann sparst du Kohle – und lass die Kugeln regeln."
+      }
+     ]
+    }
+   ],
+   "woerter": [],
+   "fragen": [
+    {
+     "id": "2026-12-18-1",
+     "frage": "Welches Problem hatte Newcomens Dampfmaschine?",
+     "antwort": "Der Zylinder wurde bei jedem Hub abgekühlt und musste neu aufgeheizt werden – riesiger Kohleverbrauch."
+    },
+    {
+     "id": "2026-12-18-2",
+     "frage": "Was war Watts entscheidende Idee und wann bekam er das Patent?",
+     "antwort": "Ein getrennter Kondensator, damit der Zylinder heiß bleibt. Patent am 5. Januar 1769."
+    },
+    {
+     "id": "2026-12-18-3",
+     "frage": "Wie verdienten Boulton & Watt ihr Geld?",
+     "antwort": "Die Gebühr richtete sich nach der Kohle, die der Kunde durch die Maschine einsparte."
+    },
+    {
+     "id": "2026-12-18-4",
+     "frage": "Wie funktioniert der Fliehkraftregler von 1788?",
+     "antwort": "Kugeln drehen mit; zu schnell → sie gehen nach außen und schließen das Dampfventil, zu langsam → Ventil öffnet. Ein Regelkreis."
+    },
+    {
+     "id": "2026-12-18-5",
+     "frage": "Wo lief 1785 die erste Dampfmaschine nach Watts Bauart in Deutschland?",
+     "antwort": "Am König-Friedrich-Schacht bei Hettstedt im Mansfelder Kupferbergbau, zum Wasserpumpen."
+    },
+    {
+     "id": "2026-12-18-6",
+     "frage": "Warum stieg der DAX, obwohl die EZB die Zinsen erhöht hat?",
+     "antwort": "Die Erhöhung auf 2,75 % war erwartet und schon eingepreist; Chip- und KI-Werte gaben Rückenwind."
+    }
+   ],
+   "quellen": [
+    {
+     "text": "wissen.de: Die Dampfmaschine verändert die Welt – bis heute",
+     "url": "https://www.wissen.de/die-dampfmaschine-veraendert-die-welt-bis-heute"
+    },
+    {
+     "text": "Science Museum Blog: James Watt and the separate condenser",
+     "url": "https://blog.sciencemuseum.org.uk/james-watt-and-the-separate-condenser"
+    },
+    {
+     "text": "World History Encyclopedia: Watt Steam Engine",
+     "url": "https://www.worldhistory.org/Watt_Steam_Engine"
+    },
+    {
+     "text": "Lernhelfer (Duden Learnattack): James Watt",
+     "url": "https://www.lernhelfer.de/schuelerlexikon/physik/artikel/james-watt"
+    },
+    {
+     "text": "ingenieur.de: Genie unter Dampf – James Watt und seine Erfindungen",
+     "url": "https://www.ingenieur.de/genie-unter-dampf-james-watt-und-seine-erfindungen-4683ca93-7970-4dfd-b86b-0bf833ed72f2/"
+    },
+    {
+     "text": "Showcaves.com: Mansfeld Museum Hettstedt",
+     "url": "https://showcaves.com/english/de/mines/Mansfeld.html"
+    },
+    {
+     "text": "dpa-AFX via ariva.de: Dax weiter auf Erholungskurs nach EZB-Zinserhöhung (17.12.2026)",
+     "url": "https://www.ariva.de/news/aktien-frankfurt-dax-weiter-auf-erholungskurs-nach-12245035"
+    },
+    {
+     "text": "cash-online: EZB erhöht Leitzins zum dritten Mal – Einlagenzins steigt auf 2,75 Prozent",
+     "url": "https://www.cash-online.de/a/ezb-erhoeht-leitzins-zum-dritten-mal-einlagenzins-steigt-auf-275-prozent-733832/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17",
+   "datum": "2026-12-17",
+   "titel": "Girokonto und Zinsen: Was die Bank mit deinem Geld macht",
+   "bereich": "Wirtschaft & Finanzen",
+   "vorspann": [
+    {
+     "typ": "absatz",
+     "text": "Dein Geld liegt nicht in einem Tresor – du hast es der Bank geliehen. Heute geht es darum, wer den Preis des Geldes bestimmt, warum Sparen nur knapp gegen die Inflation ankommt und warum der Dispo so teuer ist."
+    }
+   ],
+   "marktecke": {
+    "titel": "Heute entscheidet die EZB",
+    "bloecke": [
+     {
+      "typ": "absatz",
+      "text": "Heute Nachmittag gibt die Europäische Zentralbank ihren Zinsentscheid bekannt. Ökonomen erwarten, dass sie den Einlagensatz zum dritten Mal in diesem Jahr anhebt, von 2,5 auf 2,75 Prozent. Grund ist die Inflation im Euroraum: Sie lag im November bei 3,7 Prozent, angetrieben vom Energiepreisschock. Das Ziel sind 2 Prozent."
+     }
+    ],
+    "stand": "Stand: 17.12.2026 · Quellen: Finanztip, trend.at (APA)"
+   },
+   "abschnitte": [
+    {
+     "titel": "Dein Kontostand ist ein Kredit an die Bank",
+     "bloecke": [
+      {
+       "typ": "absatz",
+       "text": "Stell dir vor, dein Gehalt landet am Monatsende auf deinem Girokonto. Es fühlt sich an, als läge dein Geld dort in einem Tresor. Das stimmt aber nicht. Rechtlich hast du der Bank dein Geld geliehen. Auf dem Konto steht nur eine Forderung: Die Bank schuldet dir diesen Betrag und muss ihn auszahlen, wenn du ihn willst."
+      },
+      {
+       "typ": "absatz",
+       "text": "Dieses Geld auf Konten nennt man Buchgeld oder Giralgeld. Es ist der weitaus größte Teil des Geldes im Umlauf, Scheine und Münzen sind nur ein kleiner Rest. Wenn du mit Karte zahlst, wandert kein Schein, sondern eine Buchung von einem Konto zum anderen."
+      },
+      {
+       "typ": "absatz",
+       "text": "Die Bank arbeitet mit diesem Geld: Sie vergibt Kredite an Firmen, an Leute, die ein Haus bauen, oder an Autokäufer. Für Kredite verlangt sie höhere Zinsen, als sie Sparern zahlt. Diesen Unterschied nennt man Zinsmarge. Neben Gebühren ist er die wichtigste Einnahmequelle klassischer Banken."
+      },
+      {
+       "typ": "absatz",
+       "text": "Banken behalten dabei nur einen Teil als schnell verfügbare Reserve. Das funktioniert, weil nie alle Kunden gleichzeitig ihr ganzes Geld abheben. Wenn doch viele es auf einmal wollen, spricht man von einem Bank-Run – genau dafür gibt es die Einlagensicherung, zu der wir am Ende kommen."
+      },
+      {
+       "typ": "skizze",
+       "text": "Geld fließt von Sparern über die Bank zu Kreditnehmern – die Bank verdient an der Differenz der Zinsen."
+      }
+     ]
+    },
+    {
+     "titel": "Der Leitzins: der Preis des Geldes",
+     "bloecke": [
+      {
+       "typ": "absatz",
+       "text": "Wer bestimmt, wie hoch Zinsen sind? Ganz oben steht die Europäische Zentralbank, kurz EZB, in Frankfurt. Sie ist für den Euro zuständig. Ihre wichtigste Aufgabe ist Preisstabilität: Die Inflation soll mittelfristig bei 2 Prozent pro Jahr liegen."
+      },
+      {
+       "typ": "absatz",
+       "text": "Ihr wichtigstes Werkzeug ist der Einlagensatz. Das ist der Zins, den Banken bekommen, wenn sie überschüssiges Geld über Nacht bei der Zentralbank parken. Er liegt gerade bei 2,5 Prozent. Keine Bank verleiht Geld billiger, als sie es bei der EZB sicher parken könnte. Deshalb zieht dieser Leitzins die anderen Zinsen mit: Kreditzinsen, Tagesgeld, Baufinanzierung."
+      },
+      {
+       "typ": "absatz",
+       "text": "Die Logik dahinter: Steigen die Zinsen, werden Kredite teurer und Sparen lohnt sich mehr. Menschen und Firmen geben weniger aus, die Nachfrage sinkt, die Preise steigen langsamer. Sinken die Zinsen, passiert das Gegenteil. 2026 hat die EZB die Zinsen schon im Juni und im September erhöht, weil ein Energiepreisschock die Inflation angetrieben hat. Heute fällt die nächste Entscheidung."
+      },
+      {
+       "typ": "absatz",
+       "text": "Was heißt das für dich? Erhöht die EZB, heben Banken meist zuerst die Kreditzinsen an. Die Zinsen fürs Tagesgeld folgen oft langsamer und nicht bei jeder Bank. Wer Erspartes hat, sollte deshalb ab und zu vergleichen, statt einfach bei der Hausbank zu bleiben."
+      },
+      {
+       "typ": "skizze",
+       "text": "Wirkungskette: höherer Leitzins → teurere Kredite und attraktiveres Sparen → weniger Nachfrage → weniger Inflation."
+      }
+     ]
+    },
+    {
+     "titel": "Zinsen für dich: Tagesgeld und Zinseszins",
+     "bloecke": [
+      {
+       "typ": "absatz",
+       "text": "Auf dem Girokonto selbst gibt es meist keine oder kaum Zinsen. Es ist für den Alltag gedacht: Gehalt rein, Miete, Einkäufe und Handyvertrag raus. Für Erspartes gibt es das Tagesgeldkonto. Dort ist das Geld jederzeit verfügbar und bringt Zinsen. Die besten dauerhaften Angebote lagen Anfang Dezember 2026 bei gut 2,5 Prozent. Deutlich höhere Werte sind meist Lockangebote, die nur wenige Monate gelten."
+      },
+      {
+       "typ": "absatz",
+       "text": "Spannend wird es mit dem Zinseszins: Zinsen, die du nicht abhebst, bringen selbst wieder Zinsen. 1.000 Euro zu 2,5 Prozent werden nach einem Jahr zu 1.025 Euro, nach zehn Jahren zu rund 1.280 Euro. Jedes Jahr wächst der Betrag ein kleines bisschen schneller, weil die Basis größer wird."
+      },
+      {
+       "typ": "absatz",
+       "text": "Aber Vorsicht vor der Inflation. Entscheidend ist der Realzins, also Zins minus Inflation. In Deutschland lagen die Verbraucherpreise im November 2,6 Prozent über dem Vorjahr. Bei 2,5 Prozent Zinsen bleibt real ungefähr nichts übrig – das Geld behält nur seine Kaufkraft. Auf einem Girokonto ohne Zinsen verliert es dagegen Jahr für Jahr an Wert."
+      },
+      {
+       "typ": "absatz",
+       "text": "Noch ein Detail: Zinsen sind Kapitalerträge und damit steuerpflichtig. Bis 1.000 Euro im Jahr bleiben sie aber steuerfrei, wenn du deiner Bank einen Freistellungsauftrag gibst. Das ist der Sparer-Pauschbetrag. Darüber fällt die Abgeltungsteuer von 25 Prozent an, plus Solidaritätszuschlag und gegebenenfalls Kirchensteuer."
+      },
+      {
+       "typ": "skizze",
+       "text": "So wachsen 1.000 Euro bei 2,5 Prozent Zins über zehn Jahre – der Zinseszins macht die Kurve langsam steiler."
+      }
+     ]
+    },
+    {
+     "titel": "Die teure Seite: der Dispokredit",
+     "bloecke": [
+      {
+       "typ": "absatz",
+       "text": "Jetzt dreht sich das Spiel um. Rutschst du mit dem Girokonto ins Minus, leihst du dir Geld von der Bank. Das nennt man Dispositionskredit oder kurz Dispo. Er ist bequem, weil man nichts extra beantragen muss – und genau deshalb gefährlich."
+      },
+      {
+       "typ": "absatz",
+       "text": "Laut einer Auswertung von Verivox auf Basis von BaFin-Daten verlangten Banken Anfang Dezember 2026 im Schnitt 11,66 Prozent Dispozinsen, die teuersten knapp 16 Prozent. Zum Vergleich: Der Leitzins liegt bei 2,5 Prozent. Die Zinsmarge ist hier also riesig."
+      },
+      {
+       "typ": "absatz",
+       "text": "Ein Beispiel: Wer ein ganzes Jahr lang 1.000 Euro im Minus steht, zahlt bei 11,66 Prozent rund 117 Euro Zinsen. Auf dem Tagesgeld bekäme man für 1.000 Euro im selben Jahr nur etwa 25 Euro. Die Faustregel: Der Dispo ist eine Notlösung für ein paar Tage, keine Dauerfinanzierung. Wer länger im Minus steckt, sollte es schnell abbauen."
+      },
+      {
+       "typ": "skizze",
+       "text": "Gleiche 1.000 Euro, ein Jahr: Tagesgeld bringt rund 25 Euro, der Dispo kostet rund 117 Euro."
+      }
+     ]
+    },
+    {
+     "titel": "Wie sicher ist mein Geld?",
+     "bloecke": [
+      {
+       "typ": "absatz",
+       "text": "Und wenn die Bank pleitegeht? Dafür gibt es die gesetzliche Einlagensicherung. Sie schützt bis zu 100.000 Euro pro Person und pro Bank, Zinsen eingeschlossen. Geschützt sind Einlagen wie Girokonto, Tagesgeld, Festgeld und Sparbuch. Die Entschädigung muss spätestens sieben Arbeitstage nach Feststellung des Entschädigungsfalls kommen."
+      },
+      {
+       "typ": "absatz",
+       "text": "Bezahlt wird das nicht vom Staat, sondern von den Banken selbst: Sie zahlen jedes Jahr Beiträge in Sicherungstöpfe, riskantere Banken mehr. Aktien und ETFs im Depot sind übrigens keine Einlagen. Sie gehören dir direkt und sind deshalb anders geschützt – dazu mehr an einem späteren Finanz-Tag."
+      },
+      {
+       "typ": "absatz",
+       "text": "Für dich heißt das praktisch: Girokonto für den Alltag, Tagesgeld für Erspartes, den Dispo meiden. Wenn bald der Notgroschen dran ist, weißt du schon, wo er liegen sollte."
+      },
+      {
+       "typ": "skizze",
+       "text": "Einlagensicherung: bis 100.000 Euro je Person und Bank, Auszahlung in höchstens sieben Arbeitstagen."
+      },
+      {
+       "typ": "merksatz",
+       "text": "Bild: Vor einer Tresortür mit dem Schild 100.000 € steht die EZB als Dirigentin und schlägt mit ihrem Taktstock 2,5. Links plätschert ein kleiner Tagesgeld-Bach, der 2,5 Prozent zu dir bringt. Rechts donnert ein Dispo-Wasserfall, der dir 11,7 Prozent wegspült. Merksatz: Mein Konto ist ein Kredit an die Bank."
+      }
+     ]
+    }
+   ],
+   "woerter": [],
+   "fragen": [
+    {
+     "id": "2026-12-17-1",
+     "frage": "Wem gehört rechtlich das Geld auf deinem Girokonto?",
+     "antwort": "Der Bank. Du hast nur eine Forderung gegen sie – du hast ihr das Geld geliehen."
+    },
+    {
+     "id": "2026-12-17-2",
+     "frage": "Was ist der Einlagensatz der EZB und wo lag er vor dem heutigen Entscheid?",
+     "antwort": "Der Zins, den Banken fürs Parken von Geld bei der EZB bekommen; 2,5 Prozent."
+    },
+    {
+     "id": "2026-12-17-3",
+     "frage": "Warum erhöht eine Zentralbank die Zinsen, wenn die Inflation hoch ist?",
+     "antwort": "Kredite werden teurer, Sparen lohnt mehr, die Nachfrage sinkt – dadurch steigen die Preise langsamer."
+    },
+    {
+     "id": "2026-12-17-4",
+     "frage": "Was ist der Realzins, und wie hoch ist er ungefähr bei 2,5 % Zins und 2,6 % Inflation?",
+     "antwort": "Zins minus Inflation; etwa null (leicht negativ)."
+    },
+    {
+     "id": "2026-12-17-5",
+     "frage": "Wie hoch war der durchschnittliche Dispozins Anfang Dezember 2026, und was kosten 1.000 Euro Minus ein Jahr lang?",
+     "antwort": "Rund 11,66 Prozent; etwa 117 Euro."
+    },
+    {
+     "id": "2026-12-17-6",
+     "frage": "Wie viel Geld schützt die gesetzliche Einlagensicherung, und wer bezahlt sie?",
+     "antwort": "Bis 100.000 Euro pro Person und Bank; bezahlt von den Banken über Beiträge."
+    }
+   ],
+   "quellen": [
+    {
+     "text": "Finanztip: Zinsen steigen weiter – jetzt neuer EZB-Turbo? (10.12.2026)",
+     "url": "https://www.finanztip.de/daily/zinsen-steigen-weiter-jetzt-neuer-ezb-turbo/"
+    },
+    {
+     "text": "trend.at: EZB vor drittem Zinsschritt im Jahr 2026 (11.12.2026)",
+     "url": "https://www.trend.at/news/ezb-vor-drittem-zinsschritt-im-jahr"
+    },
+    {
+     "text": "Destatis: Inflationsrate im November 2026 (Pressemitteilung Nr. 429)",
+     "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_429_611.html"
+    },
+    {
+     "text": "cash.: Kontoüberziehung wird teurer – Dispozinsen steigen erneut (Verivox/BaFin, 08.12.2026)",
+     "url": "https://www.cash-online.de/a/kontoueberziehung-wird-teurer-dispozinsen-steigen-erneut-732890/"
+    },
+    {
+     "text": "Deutsche Bundesbank: Einlagensicherung",
+     "url": "https://www.bundesbank.de/de/aufgaben/bankenaufsicht/einzelaspekte/einlagensicherung-597886"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-16",
+   "datum": "2026-12-16",
+   "titel": "Die Vergessenskurve – und wie du sie austrickst",
+   "bereich": "Gehirn & Lernen",
+   "vorspann": [
+    {
+     "typ": "absatz",
+     "text": "Warum du das meiste Gelernte schon morgen nicht mehr weißt und wie zwei einfache Tricks das ändern. Eine Geschichte über einen Mann, sinnlose Silben und die Idee hinter deinen Mittagsfragen."
+    }
+   ],
+   "marktecke": {
+    "titel": "EZB dürfte morgen die Zinsen erhöhen",
+    "bloecke": [
+     {
+      "typ": "absatz",
+      "text": "Morgen, am Donnerstag, entscheidet die Europäische Zentralbank über ihre Leitzinsen. In einer Reuters-Umfrage erwarten alle 71 befragten Ökonomen, dass der Einlagensatz um 0,25 Prozentpunkte auf 2,75 Prozent steigt, es wäre die dritte Erhöhung in diesem Jahr. Höhere Zinsen machen Kredite teurer und Sparen attraktiver; so will die EZB die Preissteigerung bremsen."
+     }
+    ],
+    "stand": "Stand: 16.12.2026 · Quellen: Reuters-Umfrage (über cash-online.de), Morningstar"
+   },
+   "abschnitte": [
+    {
+     "titel": "Der Mann, der sinnlose Silben lernte",
+     "bloecke": [
+      {
+       "typ": "absatz",
+       "text": "Berlin, um 1880. Der junge Philosoph Hermann Ebbinghaus sitzt am Schreibtisch und lernt Silben, die nichts bedeuten: „BOK“, „ZEF“, „WUB“, „KIR“. Immer nach dem Muster Konsonant, Vokal, Konsonant. Rund 2.300 solcher Silben hat er sich gebaut. Er legt sie zu Listen zusammen und liest sie im Takt eines Metronoms, bis er eine Liste zweimal hintereinander fehlerfrei aufsagen kann."
+      },
+      {
+       "typ": "absatz",
+       "text": "Warum ausgerechnet sinnlose Silben? Weil echte Wörter Erinnerungen wecken. Bei „Haus“ denkt jeder an etwas Bestimmtes, und das hilft beim Merken. Genau das wollte Ebbinghaus ausschalten, denn er wollte das reine Vergessen messen. Dabei war er Forscher und Versuchsperson zugleich: Jahrelang testete er nur sich selbst."
+      },
+      {
+       "typ": "absatz",
+       "text": "Sein cleverster Einfall war die Ersparnismethode. Er stoppte, wie lange er brauchte, um eine Liste zu lernen. Nach einer Pause lernte er dieselbe Liste noch einmal und stoppte wieder. Ging es beim zweiten Mal schneller, war offenbar noch etwas im Kopf, auch wenn er die Silben nicht mehr hätte aufsagen können. Die gesparte Zeit in Prozent nannte er Ersparnis. 1885 erschien sein Buch „Über das Gedächtnis“. Es gilt als Startpunkt der experimentellen Gedächtnisforschung."
+      },
+      {
+       "typ": "skizze",
+       "text": "So misst die Ersparnismethode: Geht das Wiederlernen schneller, war noch etwas im Kopf."
+      }
+     ]
+    },
+    {
+     "titel": "Erst steil, dann flach",
+     "bloecke": [
+      {
+       "typ": "absatz",
+       "text": "Aus seinen Messungen entstand die berühmte Vergessenskurve. Nach 20 Minuten lag die Ersparnis bei rund 58 Prozent, nach einer Stunde bei 44 und nach einem Tag bei etwa 34 Prozent. Danach wird es ruhiger: nach sechs Tagen rund 25, nach einem Monat noch etwa 21 Prozent. Wichtig: Das sind Ersparnis-Werte, keine Prozent an Silben, die er noch sicher wusste."
+      },
+      {
+       "typ": "absatz",
+       "text": "Das Muster ist wichtiger als die genauen Zahlen. Vergessen passiert nicht gleichmäßig. Am Anfang geht es rasant, später immer langsamer. Was nach einer Woche noch da ist, bleibt meist lange."
+      },
+      {
+       "typ": "absatz",
+       "text": "Ist das nicht nur ein alter Selbstversuch eines einzelnen Mannes? Berechtigte Frage, denn in der Psychologie scheitern manche berühmte Versuche, wenn man sie wiederholt. 2015 haben die Amsterdamer Forscher Jaap Murre und Joeri Dros das Experiment deshalb genau nachgebaut. Ihre Versuchsperson verbrachte 70 Stunden mit Silbenlisten. Ergebnis: Die Kurve sah fast genauso aus wie bei Ebbinghaus. Sinnvollen Stoff, den du verstehst, vergisst du zwar langsamer als sinnlose Silben. Die Form der Kurve gilt aber auch dort."
+      },
+      {
+       "typ": "skizze",
+       "text": "Die Vergessenskurve: Am Anfang rauscht das Gelernte weg, später sinkt die Kurve nur noch langsam."
+      }
+     ]
+    },
+    {
+     "titel": "Wiederholen, kurz bevor es weg ist",
+     "bloecke": [
+      {
+       "typ": "absatz",
+       "text": "Die gute Nachricht hat Ebbinghaus gleich mitgeliefert: Verteiltes Wiederholen wirkt stärker als Pauken. In seinen Versuchen reichten 38 Wiederholungen, verteilt auf drei Tage, für dasselbe Ergebnis wie 68 Wiederholungen an einem einzigen Tag. Heute heißt das Spacing-Effekt. Eine große Metaanalyse von Nicholas Cepeda und Kollegen aus dem Jahr 2006, die über 300 Experimente zusammenfasst, bestätigt: Verteiltes Lernen schlägt Pauken fast immer."
+      },
+      {
+       "typ": "absatz",
+       "text": "Der beste Zeitpunkt zum Wiederholen liegt kurz bevor du etwas vergessen würdest. Dann ist das Erinnern ein bisschen mühsam, und genau das stärkt die Gedächtnisspur. Deshalb werden die Abstände immer größer: erst nach einem Tag, dann nach drei Tagen, nach einer Woche, nach einem Monat."
+      },
+      {
+       "typ": "absatz",
+       "text": "Der Journalist Sebastian Leitner hat daraus 1972 ein einfaches System gebaut: den Karteikasten mit Fächern. Gewusste Karten wandern ein Fach weiter und kommen seltener dran. Vergessene Karten fliegen zurück ins erste Fach. Lern-Apps wie Anki nutzen den gleichen Gedanken, nur rechnet dort der Computer die Abstände aus."
+      },
+      {
+       "typ": "skizze",
+       "text": "Jede Wiederholung zieht die Erinnerung wieder hoch, und danach fällt sie langsamer ab. Darunter: der Karteikasten nach Leitner."
+      }
+     ]
+    },
+    {
+     "titel": "Abrufen schlägt Lesen",
+     "bloecke": [
+      {
+       "typ": "absatz",
+       "text": "Der zweite Trick klingt fast zu einfach: Frag dich selbst ab. 2006 ließen die Psychologen Henry Roediger und Jeffrey Karpicke von der Washington University in St. Louis Studierende kurze Sachtexte lernen. Eine Gruppe las den Text mehrmals. Die andere las ihn einmal und schrieb danach auf, woran sie sich erinnern konnte, ohne nachzusehen."
+      },
+      {
+       "typ": "absatz",
+       "text": "Fünf Minuten später lagen die Leser vorne. Doch schon nach zwei Tagen drehte sich das Bild. Nach einer Woche wusste die Gruppe, die sich selbst abgefragt hatte, deutlich mehr: im ersten Experiment etwa 56 Prozent der Inhalte, die Leser nur etwa 42 Prozent."
+      },
+      {
+       "typ": "absatz",
+       "text": "Warum? Nochmal lesen fühlt sich leicht an, weil alles bekannt wirkt. Dieses Gefühl täuscht, denn Wiedererkennen ist nicht dasselbe wie Wissen. Beim Abrufen musst du die Spur selbst finden. Das ist anstrengend, und genau diese Anstrengung macht die Erinnerung stabiler. Forscher sprechen von wünschenswerten Erschwernissen."
+      },
+      {
+       "typ": "skizze",
+       "text": "Roediger und Karpicke 2006, Experiment 1: Kurzfristig gewinnt Lesen, nach zwei Tagen und nach einer Woche gewinnt Abfragen."
+      }
+     ]
+    },
+    {
+     "titel": "Was das für dich heißt",
+     "bloecke": [
+      {
+       "typ": "absatz",
+       "text": "Genau nach diesen Regeln ist deine Zeitung jetzt gebaut. Morgens liest du, mittags fragen dich die Mittagsfragen ab: Das ist der Testing-Effekt. Was du gewusst hast, kommt nach einem Tag, drei Tagen, einer Woche und einem Monat wieder. Was nicht, ist schon morgen wieder dran: Das ist der Spacing-Effekt. Sonntags gibt es eine große Runde mit allem aus der Woche."
+      },
+      {
+       "typ": "absatz",
+       "text": "Ein Gedächtnispalast hilft an einer anderen Stelle, nämlich beim Einspeichern. Bilder an festen Orten merkt sich das Gehirn besonders gut. Gegen die Vergessenskurve hilft aber auch der Palast nur, wenn du die Route regelmäßig abläufst. Deshalb kannst du die Fachwörter hinten abhaken, sobald sie im Palast liegen."
+      },
+      {
+       "typ": "absatz",
+       "text": "Für die Schule heißt das: lieber viermal 20 Minuten an verschiedenen Tagen als einmal 80 Minuten am Abend vor der Klassenarbeit. Und lieber Aufgaben selbst rechnen und dich abfragen, als Lösungen und Mitschriften nur durchzulesen."
+      },
+      {
+       "typ": "skizze",
+       "text": "Nach genau diesen Regeln läuft jetzt deine Zeitung."
+      },
+      {
+       "typ": "merksatz",
+       "text": "Vergessen rennt am Anfang. Wer früh, oft und aktiv wiederholt, holt es ein."
+      }
+     ]
+    }
+   ],
+   "woerter": [],
+   "fragen": [
+    {
+     "id": "2026-12-16-1",
+     "frage": "Warum lernte Ebbinghaus sinnlose Silben statt echter Wörter?",
+     "antwort": "Echte Wörter wecken Bedeutungen und Erinnerungen. Das hätte beim Merken geholfen und die Messung des reinen Vergessens verfälscht."
+    },
+    {
+     "id": "2026-12-16-2",
+     "frage": "Was misst die Ersparnismethode?",
+     "antwort": "Wie viel weniger Zeit man braucht, um etwas ein zweites Mal zu lernen. Die gesparte Zeit zeigt, was noch im Gedächtnis war."
+    },
+    {
+     "id": "2026-12-16-3",
+     "frage": "Wie verläuft die Vergessenskurve?",
+     "antwort": "Am Anfang steil, danach immer flacher. Bei Ebbinghaus: nach einem Tag ca. 34 % Ersparnis, nach einem Monat noch ca. 21 %."
+    },
+    {
+     "id": "2026-12-16-4",
+     "frage": "Was ist der Spacing-Effekt, und wie nutzt das Leitner-System ihn?",
+     "antwort": "Verteiltes Lernen hält länger als Pauken. Gewusste Karten wandern ein Fach weiter und kommen in wachsenden Abständen wieder, vergessene zurück ins erste Fach."
+    },
+    {
+     "id": "2026-12-16-5",
+     "frage": "Was kam bei Roediger und Karpicke (2006) nach einer Woche heraus?",
+     "antwort": "Wer sich selbst abgefragt hatte, wusste ca. 56 % der Inhalte, wer nur mehrmals gelesen hatte, ca. 42 %."
+    },
+    {
+     "id": "2026-12-16-6",
+     "frage": "Was erwarten Ökonomen morgen von der EZB?",
+     "antwort": "Eine Erhöhung des Einlagensatzes um 0,25 Prozentpunkte auf 2,75 Prozent (Reuters-Umfrage unter 71 Ökonomen)."
+    }
+   ],
+   "quellen": [
+    {
+     "text": "Ebbinghaus, H. (1885): Über das Gedächtnis. Leipzig: Duncker & Humblot"
+    },
+    {
+     "text": "Murre & Dros (2015): Replication and Analysis of Ebbinghaus’ Forgetting Curve. PLOS ONE",
+     "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0120644"
+    },
+    {
+     "text": "Roediger & Karpicke (2006): Test-Enhanced Learning. Psychological Science",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/16507066/"
+    },
+    {
+     "text": "Cepeda u. a. (2006): Distributed practice in verbal recall tasks. Psychological Bulletin",
+     "url": "https://doi.org/10.1037/0033-2909.132.3.354"
+    },
+    {
+     "text": "Leitner, S. (1972): So lernt man lernen"
+    },
+    {
+     "text": "Marktecke: Reuters-Umfrage unter 71 Ökonomen, berichtet von cash-online.de",
+     "url": "https://www.cash-online.de/a/dritte-ezb-zinserhoehung-erwartet-fuer-46-von-71-oekonomen-ist-dann-schluss-733260/"
+    },
+    {
+     "text": "Marktecke: Morningstar – Zinsentscheidung der EZB: Was ist am 17. Dezember zu erwarten?",
+     "url": "https://global.morningstar.com/de/wirtschaft/zinsentscheidung-der-ezb-was-ist-am-17-dezember-zu-erwarten"
+    }
+   ]
+  }
+ ]
+}
